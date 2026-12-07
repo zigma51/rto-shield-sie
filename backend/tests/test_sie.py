@@ -79,3 +79,9 @@ def test_desk_holds_high_value_cod_to_risky_pincode_and_asks_when_unclear(monkey
         status="NO_MATCH", query=t, sie_models=["a", "b", "c"]))
     r = desk.process_inbound("text", text="near banyan tree", order_value_inr=500)
     assert r.decision == "ASK_CUSTOMER" and r.language == "en"
+
+
+def test_audio_format_detected_from_bytes_not_filename():
+    from app.services import transcribe
+    assert transcribe.detect_format(b"RIFF....WAVE", "note.ogg") == "wav"
+    assert transcribe.detect_format(b"OggS....", "") == "ogg"
