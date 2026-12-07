@@ -35,7 +35,7 @@ def check_outbound(text: str, *, commits_money: bool = False, approved: bool = F
     s = get_settings()
     score = None
     try:
-        res = sie.get_client().extract(s.sie_guard_model, sie.item(text=text))
+        res = sie.get_client().generate(s.sie_guard_model, text, max_new_tokens=32, temperature=0.0)
         score = _unsafe_probability(res)
         if score is not None and score >= 0.5:
             return GuardVerdict(decision="BLOCK", reasons=[*reasons, "SIE guard flagged message unsafe"],
@@ -51,12 +51,12 @@ def check_outbound(text: str, *, commits_money: bool = False, approved: bool = F
 
 
 def _unsafe_probability(res: dict) -> float | None:
-    """Normalise a guard result. Shape is confirmed against the live API in scripts/sie_probe.py."""
-    data = res.get("data") or {}
-    for key in ("unsafe_probability", "probability", "score"):
-        if key in data:
-            return float(data[key])
-    verdict = str(data.get("verdict") or data.get("label") or "").lower()
-    if verdict:
-        return 1.0 if verdict in ("unsafe", "yes", "harmful") else 0.0
+    """Qwen3Guard-Gen replies like 'Safety: Safe|Controversial|Unsafe'. Unsafe=1.0, Controversial=0.5."""
+    out = str(res.get("text", "")).lower()
+    if "unsafe" in out:
+        return 1.0
+    if "controversial" in out:
+        return 0.5
+    if "safe" in out:
+        return 0.0
     return None

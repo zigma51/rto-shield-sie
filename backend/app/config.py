@@ -24,9 +24,9 @@ class Settings(BaseSettings):
     sie_api_key: str = ""
     sie_base_url: str = ""
     sie_embed_model: str = "BAAI/bge-m3"
-    sie_rerank_model: str = "BAAI/bge-reranker-v2-m3"
+    sie_rerank_model: str = "Qwen/Qwen3-Reranker-0.6B"
     sie_extract_model: str = "urchade/gliner_multi-v2.1"
-    sie_guard_model: str = "granite-guardian-2b"
+    sie_guard_model: str = "Qwen/Qwen3Guard-Gen-4B"
     sie_asr_model: str = "openai/whisper-large-v3-turbo"
     maps_api_key: str = ""
     demo_mode: bool = True

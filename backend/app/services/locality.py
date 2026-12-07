@@ -19,8 +19,8 @@ from app.services import sie
 logger = logging.getLogger(__name__)
 _PATH = Path(__file__).resolve().parents[1] / "data" / "localities.json"
 
-MATCH_CONF = 0.60    # sigmoid(rerank logit) needed to accept
-MARGIN = 0.75        # logit gap to runner-up needed to accept without asking
+MATCH_CONF = 0.60    # rerank probability needed to accept (Qwen3-Reranker scores are 0..1)
+MARGIN = 0.25        # probability gap to runner-up needed to accept without asking
 RETRIEVE_K = 6
 
 
@@ -48,10 +48,6 @@ def load_catalogue() -> list[dict]:
 
 def _doc(e: dict) -> str:
     return f"{e['locality']}, {e['city']} {e['pincode']} ({', '.join(e['aliases'])})"
-
-
-def _sigmoid(x: float) -> float:
-    return 1.0 / (1.0 + math.exp(-x))
 
 
 def _cos(a, b) -> float:
@@ -99,7 +95,7 @@ def match_locality(raw: str, city: str | None = None) -> LocalityMatch:
         for pos, r in enumerate(scored["scores"]):
             e = top[_idx(r, pos, top)]
             cands.append((Candidate(locality=e["locality"], city=e["city"], pincode=e["pincode"],
-                                    confidence=round(_sigmoid(float(r["score"])), 3)), float(r["score"])))
+                                    confidence=round(float(r["score"]), 3)), float(r["score"])))
         cands.sort(key=lambda t: -t[1])
     except Exception as exc:
         logger.warning("locality.match failed: %s", type(exc).__name__)
@@ -122,8 +118,8 @@ def match_locality(raw: str, city: str | None = None) -> LocalityMatch:
 
 
 def _idx(r: dict, pos: int, top: list[dict]) -> int:
-    """Map a score entry back to its candidate: item_id if present, else input position."""
+    """Map a score entry back to its candidate: item_id ("item-N") if present, else position."""
     iid = r.get("item_id")
-    if isinstance(iid, str) and iid.isdigit():
-        iid = int(iid)
+    if isinstance(iid, str) and iid.rsplit("-", 1)[-1].isdigit():
+        iid = int(iid.rsplit("-", 1)[-1])
     return iid if isinstance(iid, int) and 0 <= iid < len(top) else pos

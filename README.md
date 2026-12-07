@@ -15,8 +15,8 @@
 |---|---|---|---|
 | `extract` (NER) | `urchade/gliner_multi-v2.1` | `services/locality.py::extract_query` | Pulls locality/landmark spans out of mixed-script address text |
 | `encode` (dense) | `BAAI/bge-m3` | `services/locality.py::match_locality` | Multilingual retrieval of candidate catalogue localities (Hindi, Devanagari, Roman) |
-| `score` (rerank) | `BAAI/bge-reranker-v2-m3` | `services/locality.py::match_locality` | Cross-encoder rerank → calibrated confidence; **MATCHED / AMBIGUOUS (ask) / NO_MATCH (refuse to guess)** |
-| guard | `granite-guardian-2b` | `services/outbound_guard.py` | Checks every agent message before sending; fail-closed; money-committing messages `HOLD_FOR_APPROVAL` |
+| `score` (rerank) | `Qwen/Qwen3-Reranker-0.6B` | `services/locality.py::match_locality` | Reranker probability → confidence; **MATCHED / AMBIGUOUS (ask) / NO_MATCH (refuse to guess)** |
+| guard (`generate`) | `Qwen/Qwen3Guard-Gen-4B` | `services/outbound_guard.py` | Checks every agent message before sending; fail-closed; money-committing messages `HOLD_FOR_APPROVAL` |
 | speech-to-text | `openai/whisper-large-v3-turbo` | `services/transcribe.py`, `POST /api/sie/voice-note` | Voice notes → text → locality match |
 
 Gemini does the conversational planning; SIE does retrieval, matching, guarding and transcription.

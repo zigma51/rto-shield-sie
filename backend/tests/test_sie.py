@@ -17,7 +17,10 @@ class FakeSIE:
         if labels:
             ents = [{"label": "locality", "text": w} for w in ("kothrud", "baner", "powai") if w in t.lower()]
             return {"entities": ents}
-        return {"data": {"unsafe_probability": 0.9 if "idiot" in t.lower() else 0.02}}
+        raise AssertionError("guard must use generate()")
+
+    def generate(self, model, prompt, **kw):
+        return {"text": "Safety: Unsafe\nCategories: Insult" if "idiot" in prompt.lower() else "Safety: Safe"}
 
     def encode(self, model, items):
         def one(i):
@@ -26,7 +29,7 @@ class FakeSIE:
 
     def score(self, model, query, items):
         q = self._vec(query["text"])
-        out = [{"item_id": str(n), "score": 4.0 if q & self._vec(i["text"]) else -4.0} for n, i in enumerate(items)]
+        out = [{"item_id": f"item-{n}", "score": 0.99 if q & self._vec(i["text"]) else 0.001} for n, i in enumerate(items)]
         for r, s in enumerate(sorted(out, key=lambda x: -x["score"])):
             s["rank"] = r
         return {"scores": out}
