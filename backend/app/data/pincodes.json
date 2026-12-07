@@ -1,0 +1,612 @@
+{
+  "411001": {
+    "city": "Pune",
+    "state": "Maharashtra",
+    "rto_tier": 0
+  },
+  "411038": {
+    "city": "Pune",
+    "state": "Maharashtra",
+    "rto_tier": 0
+  },
+  "411014": {
+    "city": "Pune",
+    "state": "Maharashtra",
+    "rto_tier": 0
+  },
+  "411045": {
+    "city": "Pune",
+    "state": "Maharashtra",
+    "rto_tier": 0
+  },
+  "411004": {
+    "city": "Pune",
+    "state": "Maharashtra",
+    "rto_tier": 0
+  },
+  "411007": {
+    "city": "Pune",
+    "state": "Maharashtra",
+    "rto_tier": 0
+  },
+  "411028": {
+    "city": "Pune",
+    "state": "Maharashtra",
+    "rto_tier": 0
+  },
+  "411057": {
+    "city": "Pune",
+    "state": "Maharashtra",
+    "rto_tier": 0
+  },
+  "400050": {
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "rto_tier": 0
+  },
+  "400053": {
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "rto_tier": 0
+  },
+  "400070": {
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "rto_tier": 0
+  },
+  "400097": {
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "rto_tier": 0
+  },
+  "400001": {
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "rto_tier": 0
+  },
+  "400012": {
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "rto_tier": 0
+  },
+  "400028": {
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "rto_tier": 0
+  },
+  "400064": {
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "rto_tier": 0
+  },
+  "400076": {
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "rto_tier": 0
+  },
+  "400101": {
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "rto_tier": 0
+  },
+  "440010": {
+    "city": "Nagpur",
+    "state": "Maharashtra",
+    "rto_tier": 1
+  },
+  "440012": {
+    "city": "Nagpur",
+    "state": "Maharashtra",
+    "rto_tier": 1
+  },
+  "440001": {
+    "city": "Nagpur",
+    "state": "Maharashtra",
+    "rto_tier": 1
+  },
+  "440022": {
+    "city": "Nagpur",
+    "state": "Maharashtra",
+    "rto_tier": 1
+  },
+  "110024": {
+    "city": "New Delhi",
+    "state": "Delhi",
+    "rto_tier": 0
+  },
+  "110059": {
+    "city": "New Delhi",
+    "state": "Delhi",
+    "rto_tier": 1
+  },
+  "110092": {
+    "city": "New Delhi",
+    "state": "Delhi",
+    "rto_tier": 1
+  },
+  "110001": {
+    "city": "New Delhi",
+    "state": "Delhi",
+    "rto_tier": 0
+  },
+  "110016": {
+    "city": "New Delhi",
+    "state": "Delhi",
+    "rto_tier": 0
+  },
+  "110019": {
+    "city": "New Delhi",
+    "state": "Delhi",
+    "rto_tier": 0
+  },
+  "110048": {
+    "city": "New Delhi",
+    "state": "Delhi",
+    "rto_tier": 0
+  },
+  "110085": {
+    "city": "New Delhi",
+    "state": "Delhi",
+    "rto_tier": 1
+  },
+  "560034": {
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "rto_tier": 0
+  },
+  "560076": {
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "rto_tier": 0
+  },
+  "560001": {
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "rto_tier": 0
+  },
+  "560038": {
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "rto_tier": 0
+  },
+  "560043": {
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "rto_tier": 0
+  },
+  "560066": {
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "rto_tier": 0
+  },
+  "560078": {
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "rto_tier": 0
+  },
+  "560102": {
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "rto_tier": 0
+  },
+  "500032": {
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "rto_tier": 0
+  },
+  "500001": {
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "rto_tier": 0
+  },
+  "500016": {
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "rto_tier": 0
+  },
+  "500034": {
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "rto_tier": 0
+  },
+  "500081": {
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "rto_tier": 0
+  },
+  "500084": {
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "rto_tier": 0
+  },
+  "302001": {
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "rto_tier": 1
+  },
+  "302017": {
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "rto_tier": 1
+  },
+  "302015": {
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "rto_tier": 1
+  },
+  "302020": {
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "rto_tier": 1
+  },
+  "226010": {
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "rto_tier": 1
+  },
+  "226016": {
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "rto_tier": 1
+  },
+  "226001": {
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "rto_tier": 1
+  },
+  "226024": {
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "rto_tier": 1
+  },
+  "800001": {
+    "city": "Patna",
+    "state": "Bihar",
+    "rto_tier": 2
+  },
+  "800020": {
+    "city": "Patna",
+    "state": "Bihar",
+    "rto_tier": 2
+  },
+  "800013": {
+    "city": "Patna",
+    "state": "Bihar",
+    "rto_tier": 2
+  },
+  "800014": {
+    "city": "Patna",
+    "state": "Bihar",
+    "rto_tier": 2
+  },
+  "452001": {
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "rto_tier": 1
+  },
+  "452010": {
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "rto_tier": 1
+  },
+  "452002": {
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "rto_tier": 1
+  },
+  "452016": {
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "rto_tier": 1
+  },
+  "682016": {
+    "city": "Kochi",
+    "state": "Kerala",
+    "rto_tier": 0
+  },
+  "682001": {
+    "city": "Kochi",
+    "state": "Kerala",
+    "rto_tier": 0
+  },
+  "682020": {
+    "city": "Kochi",
+    "state": "Kerala",
+    "rto_tier": 0
+  },
+  "682030": {
+    "city": "Kochi",
+    "state": "Kerala",
+    "rto_tier": 0
+  },
+  "845401": {
+    "city": "Motihari",
+    "state": "Bihar",
+    "rto_tier": 2
+  },
+  "284001": {
+    "city": "Jhansi",
+    "state": "Uttar Pradesh",
+    "rto_tier": 2
+  },
+  "341001": {
+    "city": "Nagaur",
+    "state": "Rajasthan",
+    "rto_tier": 2
+  },
+  "822101": {
+    "city": "Daltonganj",
+    "state": "Jharkhand",
+    "rto_tier": 2
+  },
+  "600001": {
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "rto_tier": 0
+  },
+  "600020": {
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "rto_tier": 0
+  },
+  "600040": {
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "rto_tier": 0
+  },
+  "600042": {
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "rto_tier": 0
+  },
+  "600096": {
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "rto_tier": 0
+  },
+  "700001": {
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "rto_tier": 0
+  },
+  "700019": {
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "rto_tier": 0
+  },
+  "700064": {
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "rto_tier": 0
+  },
+  "700091": {
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "rto_tier": 1
+  },
+  "380001": {
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "rto_tier": 0
+  },
+  "380009": {
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "rto_tier": 0
+  },
+  "380015": {
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "rto_tier": 0
+  },
+  "380054": {
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "rto_tier": 0
+  },
+  "395001": {
+    "city": "Surat",
+    "state": "Gujarat",
+    "rto_tier": 1
+  },
+  "395007": {
+    "city": "Surat",
+    "state": "Gujarat",
+    "rto_tier": 1
+  },
+  "395009": {
+    "city": "Surat",
+    "state": "Gujarat",
+    "rto_tier": 1
+  },
+  "160001": {
+    "city": "Chandigarh",
+    "state": "Chandigarh",
+    "rto_tier": 0
+  },
+  "160017": {
+    "city": "Chandigarh",
+    "state": "Chandigarh",
+    "rto_tier": 0
+  },
+  "160022": {
+    "city": "Chandigarh",
+    "state": "Chandigarh",
+    "rto_tier": 0
+  },
+  "122001": {
+    "city": "Gurugram",
+    "state": "Haryana",
+    "rto_tier": 0
+  },
+  "122002": {
+    "city": "Gurugram",
+    "state": "Haryana",
+    "rto_tier": 0
+  },
+  "122018": {
+    "city": "Gurugram",
+    "state": "Haryana",
+    "rto_tier": 0
+  },
+  "201301": {
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "rto_tier": 0
+  },
+  "201304": {
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "rto_tier": 1
+  },
+  "400601": {
+    "city": "Thane",
+    "state": "Maharashtra",
+    "rto_tier": 0
+  },
+  "400604": {
+    "city": "Thane",
+    "state": "Maharashtra",
+    "rto_tier": 0
+  },
+  "400703": {
+    "city": "Navi Mumbai",
+    "state": "Maharashtra",
+    "rto_tier": 0
+  },
+  "400705": {
+    "city": "Navi Mumbai",
+    "state": "Maharashtra",
+    "rto_tier": 0
+  },
+  "462001": {
+    "city": "Bhopal",
+    "state": "Madhya Pradesh",
+    "rto_tier": 1
+  },
+  "462016": {
+    "city": "Bhopal",
+    "state": "Madhya Pradesh",
+    "rto_tier": 1
+  },
+  "474001": {
+    "city": "Gwalior",
+    "state": "Madhya Pradesh",
+    "rto_tier": 2
+  },
+  "208001": {
+    "city": "Kanpur",
+    "state": "Uttar Pradesh",
+    "rto_tier": 1
+  },
+  "282001": {
+    "city": "Agra",
+    "state": "Uttar Pradesh",
+    "rto_tier": 1
+  },
+  "221001": {
+    "city": "Varanasi",
+    "state": "Uttar Pradesh",
+    "rto_tier": 2
+  },
+  "834001": {
+    "city": "Ranchi",
+    "state": "Jharkhand",
+    "rto_tier": 2
+  },
+  "751001": {
+    "city": "Bhubaneswar",
+    "state": "Odisha",
+    "rto_tier": 1
+  },
+  "781001": {
+    "city": "Guwahati",
+    "state": "Assam",
+    "rto_tier": 1
+  },
+  "492001": {
+    "city": "Raipur",
+    "state": "Chhattisgarh",
+    "rto_tier": 1
+  },
+  "248001": {
+    "city": "Dehradun",
+    "state": "Uttarakhand",
+    "rto_tier": 1
+  },
+  "141001": {
+    "city": "Ludhiana",
+    "state": "Punjab",
+    "rto_tier": 1
+  },
+  "143001": {
+    "city": "Amritsar",
+    "state": "Punjab",
+    "rto_tier": 1
+  },
+  "180001": {
+    "city": "Jammu",
+    "state": "Jammu and Kashmir",
+    "rto_tier": 2
+  },
+  "342001": {
+    "city": "Jodhpur",
+    "state": "Rajasthan",
+    "rto_tier": 1
+  },
+  "313001": {
+    "city": "Udaipur",
+    "state": "Rajasthan",
+    "rto_tier": 1
+  },
+  "324001": {
+    "city": "Kota",
+    "state": "Rajasthan",
+    "rto_tier": 2
+  },
+  "641001": {
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "rto_tier": 0
+  },
+  "625001": {
+    "city": "Madurai",
+    "state": "Tamil Nadu",
+    "rto_tier": 1
+  },
+  "530001": {
+    "city": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "rto_tier": 1
+  },
+  "520001": {
+    "city": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "rto_tier": 1
+  },
+  "695001": {
+    "city": "Thiruvananthapuram",
+    "state": "Kerala",
+    "rto_tier": 0
+  },
+  "575001": {
+    "city": "Mangaluru",
+    "state": "Karnataka",
+    "rto_tier": 0
+  },
+  "570001": {
+    "city": "Mysuru",
+    "state": "Karnataka",
+    "rto_tier": 0
+  },
+  "422001": {
+    "city": "Nashik",
+    "state": "Maharashtra",
+    "rto_tier": 1
+  },
+  "431001": {
+    "city": "Chhatrapati Sambhajinagar",
+    "state": "Maharashtra",
+    "rto_tier": 1
+  }
+}

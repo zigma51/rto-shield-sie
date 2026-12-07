@@ -1,0 +1,167 @@
+[
+  {
+    "raw": "Near Ganesh temple, Kothrud, Pune 411038",
+    "expected": {
+      "flat_house": null,
+      "building": null,
+      "landmark": "Ganesh temple",
+      "city": "Pune",
+      "pincode": "411038",
+      "missing_fields": ["flat_house", "building"]
+    }
+  },
+  {
+    "raw": "Flat 302, Shanti Apartments, 14 MG Road, near Regal Square, Indore 452001",
+    "expected": {
+      "flat_house": "302",
+      "building": "Shanti Apartments",
+      "landmark": "Regal Square",
+      "city": "Indore",
+      "pincode": "452001",
+      "missing_fields": []
+    }
+  },
+  {
+    "raw": "B-204 Sai Residency, Baner Road, Pune",
+    "expected": {
+      "flat_house": "B-204",
+      "building": "Sai Residency",
+      "landmark": null,
+      "city": "Pune",
+      "pincode": null,
+      "missing_fields": ["landmark", "pincode"]
+    }
+  },
+  {
+    "raw": "mera ghar Hanuman mandir ke paas, Sector 12, Dwarka, Delhi 110078",
+    "expected": {
+      "flat_house": null,
+      "building": null,
+      "landmark": "Hanuman mandir",
+      "city": "Delhi",
+      "pincode": "110078",
+      "missing_fields": ["flat_house", "building"]
+    }
+  },
+  {
+    "raw": "फ्लैट 501, गंगा अपार्टमेंट, सिविल लाइन्स, नागपुर 440001",
+    "expected": {
+      "flat_house": "501",
+      "building": "गंगा अपार्टमेंट",
+      "landmark": null,
+      "city": "Nagpur",
+      "pincode": "440001",
+      "missing_fields": ["landmark"]
+    }
+  },
+  {
+    "raw": "H.No. 12-3-45, Tarnaka, Secunderabad, Hyderabad 500017",
+    "expected": {
+      "flat_house": "12-3-45",
+      "building": null,
+      "landmark": null,
+      "city": "Hyderabad",
+      "pincode": "500017",
+      "missing_fields": ["building", "landmark"]
+    }
+  },
+  {
+    "raw": "Room 7, Om Sai Chawl, Kurla West, Mumbai 400070",
+    "expected": {
+      "flat_house": "Room 7",
+      "building": "Om Sai Chawl",
+      "landmark": null,
+      "city": "Mumbai",
+      "pincode": "400070",
+      "missing_fields": ["landmark"]
+    }
+  },
+  {
+    "raw": "Plot 45, Sector 62, Noida, UP 201301",
+    "expected": {
+      "flat_house": "Plot 45",
+      "building": null,
+      "landmark": null,
+      "city": "Noida",
+      "pincode": "201301",
+      "missing_fields": ["building", "landmark"]
+    }
+  },
+  {
+    "raw": "Behind City Mall, MI Road, Jaipur 302001",
+    "expected": {
+      "flat_house": null,
+      "building": null,
+      "landmark": "City Mall",
+      "city": "Jaipur",
+      "pincode": "302001",
+      "missing_fields": ["flat_house"]
+    }
+  },
+  {
+    "raw": "Koramangala Bangalore",
+    "expected": {
+      "flat_house": null,
+      "building": null,
+      "landmark": null,
+      "city": "Bengaluru",
+      "pincode": null,
+      "missing_fields": ["flat_house", "building", "landmark", "pincode"]
+    }
+  },
+  {
+    "raw": "Flat 12, Lotus Heights, Andheri East, Mumbai 411001",
+    "expected": {
+      "flat_house": "12",
+      "building": "Lotus Heights",
+      "landmark": null,
+      "city": "Mumbai",
+      "pincode": "411001",
+      "missing_fields": ["landmark"]
+    }
+  },
+  {
+    "raw": "Flr 3, Wing B, Sunrise Tower, near Metro Station, Whitefield, Bengaluru 560066",
+    "expected": {
+      "flat_house": "3",
+      "building": "Sunrise Tower",
+      "landmark": "Metro Station",
+      "city": "Bengaluru",
+      "pincode": "560066",
+      "missing_fields": []
+    }
+  },
+  {
+    "raw": "flat no 8 gokul nagri opp sbi bank thane west 400601",
+    "expected": {
+      "flat_house": "8",
+      "building": "gokul nagri",
+      "landmark": "sbi bank",
+      "city": "Thane",
+      "pincode": "400601",
+      "missing_fields": []
+    }
+  },
+  {
+    "raw": "C/o Sharma ji, Gali no 4, Laxmi Nagar, Delhi - 110092",
+    "expected": {
+      "flat_house": null,
+      "building": null,
+      "landmark": null,
+      "city": "Delhi",
+      "pincode": "110092",
+      "missing_fields": ["flat_house", "landmark"]
+    }
+  },
+  {
+    "raw": "Opp. Bus Stand, Main Road, Motihari, Bihar 845401",
+    "expected": {
+      "flat_house": null,
+      "building": null,
+      "landmark": "Bus Stand",
+      "city": "Motihari",
+      "pincode": "845401",
+      "missing_fields": ["flat_house"]
+    }
+  }
+]

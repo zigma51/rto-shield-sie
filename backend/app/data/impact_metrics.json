@@ -1,0 +1,13 @@
+{
+  "label": "Simulated impact model for the demo merchant. Assumptions, not measured results.",
+  "currency": "INR",
+  "items": [
+    {"id": "baseline_rto_rate", "title": "Assumed COD return rate without RTO Shield", "value": 25, "unit": "%", "label": "Simulated assumption"},
+    {"id": "shield_rto_rate", "title": "Modelled COD return rate with RTO Shield", "value": 17, "unit": "%", "label": "Simulated projection"},
+    {"id": "avoided_per_1000", "title": "Returns avoided per 1,000 COD orders", "value": 80, "unit": "orders", "label": "Simulated: 1,000 x (25% - 17%)"},
+    {"id": "cost_per_rto", "title": "Assumed cost of one returned order", "value": 150, "unit": "INR", "label": "Simulated assumption (forward + reverse shipping and handling)"},
+    {"id": "saving_per_1000", "title": "Modelled saving per 1,000 COD orders", "value": 12000, "unit": "INR", "label": "Simulated: 80 x 150"},
+    {"id": "prepaid_conversion", "title": "Modelled prepaid conversion on offers sent", "value": 22, "unit": "%", "label": "Simulated projection"},
+    {"id": "address_fixed", "title": "Modelled share of incomplete addresses fixed before dispatch", "value": 61, "unit": "%", "label": "Simulated projection"}
+  ]
+}

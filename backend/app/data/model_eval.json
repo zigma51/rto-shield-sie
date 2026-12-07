@@ -1,0 +1,66 @@
+{
+  "model_type": "BOOSTED_TREE_CLASSIFIER",
+  "trained_rows": 16754,
+  "metrics": {
+    "roc_auc": 0.8249,
+    "precision": 0.5967,
+    "recall": 0.2945,
+    "log_loss": 0.3762
+  },
+  "top_features": [
+    {
+      "feature": "payment_mode",
+      "attribution": 0.3288
+    },
+    {
+      "feature": "is_first_order",
+      "attribution": 0.283
+    },
+    {
+      "feature": "missing_flat",
+      "attribution": 0.2278
+    },
+    {
+      "feature": "num_items",
+      "attribution": 0.074
+    },
+    {
+      "feature": "pincode_rto_tier",
+      "attribution": 0.0688
+    },
+    {
+      "feature": "city_tier",
+      "attribution": 0.0596
+    },
+    {
+      "feature": "order_value_inr",
+      "attribution": 0.0589
+    },
+    {
+      "feature": "prior_orders",
+      "attribution": 0.0231
+    },
+    {
+      "feature": "order_hour_ist",
+      "attribution": 0.0125
+    },
+    {
+      "feature": "address_completeness",
+      "attribution": 0.0087
+    },
+    {
+      "feature": "prior_rto_count",
+      "attribution": 0.0049
+    },
+    {
+      "feature": "pincode_city_mismatch",
+      "attribution": 0.0028
+    },
+    {
+      "feature": "missing_landmark",
+      "attribution": 0.0026
+    }
+  ],
+  "generated_at": "2026-11-20T10:32:48.098544+00:00",
+  "data": "synthetic"
+}

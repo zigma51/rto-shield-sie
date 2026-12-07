@@ -1,0 +1,26 @@
+{
+  "event_id": "evt_001",
+  "merchant_id": "kesar-demo",
+  "merchant_order_id": "KC-88231",
+  "customer": {
+    "name": "Priya Deshmukh",
+    "phone": "+919800000001",
+    "preferred_language": "hi"
+  },
+  "items": [
+    {
+      "sku": "KUM-OIL-30",
+      "name": "Kumkumadi Face Oil 30ml",
+      "qty": 1,
+      "price_inr": 1499
+    }
+  ],
+  "payment_mode": "COD",
+  "order_value_inr": 1499,
+  "address": {
+    "raw": "Near Ganesh temple, Kothrud, Pune 411038",
+    "city": "Pune",
+    "pincode": "411038"
+  },
+  "created_at": "2026-11-20T10:02:00Z"
+}

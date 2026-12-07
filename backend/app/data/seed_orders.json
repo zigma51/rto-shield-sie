@@ -1,0 +1,4562 @@
+{
+  "orders": [
+    {
+      "order_id": "RS-1001",
+      "merchant_id": "kesar-demo",
+      "merchant_order_id": "KC-89001",
+      "created_at": "2026-11-18T08:25:40Z",
+      "state": "DELIVERED",
+      "customer": {
+        "customer_id": "cust_1001",
+        "name": "Ananya Sharma",
+        "phone": "+919800000003",
+        "preferred_language": "en",
+        "prior_orders": 9,
+        "prior_rto": 0
+      },
+      "items": [
+        {
+          "sku": "KUM-OIL-30",
+          "name": "Kumkumadi Face Oil 30ml",
+          "qty": 1,
+          "price_inr": 1499
+        }
+      ],
+      "order_value_inr": 1499,
+      "payment": {
+        "mode": "PREPAID",
+        "status": "PAID",
+        "amount_inr": 1499,
+        "link_id": null,
+        "link_url": null,
+        "offer_id": null,
+        "paid_at": "2026-11-18T08:26:40Z"
+      },
+      "address": {
+        "raw": "Flat 101, Lotus Residency, MG Road, Near Central Park, Pune 411001",
+        "flat_house": "Flat 101",
+        "building": "Lotus Residency",
+        "street": "MG Road",
+        "landmark": "Central Park",
+        "locality": "Central",
+        "city": "Pune",
+        "state": "Maharashtra",
+        "pincode": "411001",
+        "missing_fields": [],
+        "issues": [],
+        "completeness_score": 1.0,
+        "lat": null,
+        "lng": null
+      },
+      "address_status": "VERIFIED",
+      "intent_status": "CONFIRMED",
+      "risk": {
+        "score": 0.18,
+        "band": "LOW",
+        "ml_score": 0.15,
+        "rules_score": 0.22,
+        "method": "bqml+rules",
+        "reasons": [
+          {
+            "code": "LOYAL_CUSTOMER",
+            "label": "Repeat customer with zero RTO",
+            "weight": 0.05
+          }
+        ],
+        "model_version": "v1",
+        "scored_at": "2026-11-18T08:25:50Z"
+      },
+      "next_action": "Order delivered",
+      "ndr_case": null,
+      "courier_awb": "AWB4110011001",
+      "attempt_count": 0,
+      "is_demo_hero": false,
+      "simulated": true,
+      "updated_at": "2026-11-19T04:25:40Z"
+    },
+    {
+      "order_id": "RS-1002",
+      "merchant_id": "kesar-demo",
+      "merchant_order_id": "KC-89002",
+      "created_at": "2026-11-18T09:49:40Z",
+      "state": "DELIVERED",
+      "customer": {
+        "customer_id": "cust_1002",
+        "name": "Rohan Patel",
+        "phone": "+919800000004",
+        "preferred_language": "hi",
+        "prior_orders": 6,
+        "prior_rto": 0
+      },
+      "items": [
+        {
+          "sku": "ALOE-GEL-100",
+          "name": "Aloe Saffron Gel 100g",
+          "qty": 1,
+          "price_inr": 899
+        }
+      ],
+      "order_value_inr": 899,
+      "payment": {
+        "mode": "COD",
+        "status": "COD_APPROVED",
+        "amount_inr": 899,
+        "link_id": null,
+        "link_url": null,
+        "offer_id": null,
+        "paid_at": null
+      },
+      "address": {
+        "raw": "Flat 102, Lotus Residency, MG Road, Near Central Park, Mumbai 400050",
+        "flat_house": "Flat 102",
+        "building": "Lotus Residency",
+        "street": "MG Road",
+        "landmark": "Central Park",
+        "locality": "Central",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "pincode": "400050",
+        "missing_fields": [],
+        "issues": [],
+        "completeness_score": 1.0,
+        "lat": null,
+        "lng": null
+      },
+      "address_status": "VERIFIED",
+      "intent_status": "CONFIRMED",
+      "risk": {
+        "score": 0.18,
+        "band": "LOW",
+        "ml_score": 0.15,
+        "rules_score": 0.22,
+        "method": "bqml+rules",
+        "reasons": [
+          {
+            "code": "LOYAL_CUSTOMER",
+            "label": "Repeat customer with zero RTO",
+            "weight": 0.05
+          }
+        ],
+        "model_version": "v1",
+        "scored_at": "2026-11-18T09:49:50Z"
+      },
+      "next_action": "Order delivered",
+      "ndr_case": null,
+      "courier_awb": "AWB4000501002",
+      "attempt_count": 0,
+      "is_demo_hero": false,
+      "simulated": true,
+      "updated_at": "2026-11-19T05:49:40Z"
+    },
+    {
+      "order_id": "RS-1003",
+      "merchant_id": "kesar-demo",
+      "merchant_order_id": "KC-89003",
+      "created_at": "2026-11-18T11:13:40Z",
+      "state": "DELIVERED",
+      "customer": {
+        "customer_id": "cust_1003",
+        "name": "Meera Iyer",
+        "phone": "+919800000005",
+        "preferred_language": "hi",
+        "prior_orders": 12,
+        "prior_rto": 0
+      },
+      "items": [
+        {
+          "sku": "NEEM-WASH-150",
+          "name": "Neem Tulsi Face Wash 150ml",
+          "qty": 1,
+          "price_inr": 549
+        }
+      ],
+      "order_value_inr": 549,
+      "payment": {
+        "mode": "PREPAID",
+        "status": "PAID",
+        "amount_inr": 549,
+        "link_id": null,
+        "link_url": null,
+        "offer_id": null,
+        "paid_at": "2026-11-18T11:14:40Z"
+      },
+      "address": {
+        "raw": "Flat 103, Lotus Residency, MG Road, Near Central Park, Bengaluru 560034",
+        "flat_house": "Flat 103",
+        "building": "Lotus Residency",
+        "street": "MG Road",
+        "landmark": "Central Park",
+        "locality": "Central",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "pincode": "560034",
+        "missing_fields": [],
+        "issues": [],
+        "completeness_score": 1.0,
+        "lat": null,
+        "lng": null
+      },
+      "address_status": "VERIFIED",
+      "intent_status": "CONFIRMED",
+      "risk": {
+        "score": 0.18,
+        "band": "LOW",
+        "ml_score": 0.15,
+        "rules_score": 0.22,
+        "method": "bqml+rules",
+        "reasons": [
+          {
+            "code": "LOYAL_CUSTOMER",
+            "label": "Repeat customer with zero RTO",
+            "weight": 0.05
+          }
+        ],
+        "model_version": "v1",
+        "scored_at": "2026-11-18T11:13:50Z"
+      },
+      "next_action": "Order delivered",
+      "ndr_case": null,
+      "courier_awb": "AWB5600341003",
+      "attempt_count": 0,
+      "is_demo_hero": false,
+      "simulated": true,
+      "updated_at": "2026-11-19T07:13:40Z"
+    },
+    {
+      "order_id": "RS-1004",
+      "merchant_id": "kesar-demo",
+      "merchant_order_id": "KC-89004",
+      "created_at": "2026-11-18T12:37:40Z",
+      "state": "DELIVERED",
+      "customer": {
+        "customer_id": "cust_1004",
+        "name": "Vikram Nair",
+        "phone": "+919800000006",
+        "preferred_language": "en",
+        "prior_orders": 5,
+        "prior_rto": 0
+      },
+      "items": [
+        {
+          "sku": "ASHWA-CAP-60",
+          "name": "Ashwagandha Vitality Capsules 60ct",
+          "qty": 1,
+          "price_inr": 799
+        }
+      ],
+      "order_value_inr": 799,
+      "payment": {
+        "mode": "COD",
+        "status": "COD_APPROVED",
+        "amount_inr": 799,
+        "link_id": null,
+        "link_url": null,
+        "offer_id": null,
+        "paid_at": null
+      },
+      "address": {
+        "raw": "Flat 104, Lotus Residency, MG Road, Near Central Park, Hyderabad 500032",
+        "flat_house": "Flat 104",
+        "building": "Lotus Residency",
+        "street": "MG Road",
+        "landmark": "Central Park",
+        "locality": "Central",
+        "city": "Hyderabad",
+        "state": "Telangana",
+        "pincode": "500032",
+        "missing_fields": [],
+        "issues": [],
+        "completeness_score": 1.0,
+        "lat": null,
+        "lng": null
+      },
+      "address_status": "VERIFIED",
+      "intent_status": "CONFIRMED",
+      "risk": {
+        "score": 0.18,
+        "band": "LOW",
+        "ml_score": 0.15,
+        "rules_score": 0.22,
+        "method": "bqml+rules",
+        "reasons": [
+          {
+            "code": "LOYAL_CUSTOMER",
+            "label": "Repeat customer with zero RTO",
+            "weight": 0.05
+          }
+        ],
+        "model_version": "v1",
+        "scored_at": "2026-11-18T12:37:50Z"
+      },
+      "next_action": "Order delivered",
+      "ndr_case": null,
+      "courier_awb": "AWB5000321004",
+      "attempt_count": 0,
+      "is_demo_hero": false,
+      "simulated": true,
+      "updated_at": "2026-11-19T08:37:40Z"
+    },
+    {
+      "order_id": "RS-1005",
+      "merchant_id": "kesar-demo",
+      "merchant_order_id": "KC-89005",
+      "created_at": "2026-11-18T14:01:40Z",
+      "state": "SHIPPED",
+      "customer": {
+        "customer_id": "cust_1005",
+        "name": "Sneha Kulkarni",
+        "phone": "+919800000007",
+        "preferred_language": "hi",
+        "prior_orders": 8,
+        "prior_rto": 0
+      },
+      "items": [
+        {
+          "sku": "ROSE-MIST-100",
+          "name": "Kannauj Rose Water Mist 100ml",
+          "qty": 1,
+          "price_inr": 449
+        }
+      ],
+      "order_value_inr": 449,
+      "payment": {
+        "mode": "PREPAID",
+        "status": "PAID",
+        "amount_inr": 449,
+        "link_id": null,
+        "link_url": null,
+        "offer_id": null,
+        "paid_at": "2026-11-18T14:02:40Z"
+      },
+      "address": {
+        "raw": "Flat 105, Lotus Residency, MG Road, Near Central Park, Kochi 682016",
+        "flat_house": "Flat 105",
+        "building": "Lotus Residency",
+        "street": "MG Road",
+        "landmark": "Central Park",
+        "locality": "Central",
+        "city": "Kochi",
+        "state": "Kerala",
+        "pincode": "682016",
+        "missing_fields": [],
+        "issues": [],
+        "completeness_score": 1.0,
+        "lat": null,
+        "lng": null
+      },
+      "address_status": "VERIFIED",
+      "intent_status": "CONFIRMED",
+      "risk": {
+        "score": 0.18,
+        "band": "LOW",
+        "ml_score": 0.15,
+        "rules_score": 0.22,
+        "method": "bqml+rules",
+        "reasons": [
+          {
+            "code": "LOYAL_CUSTOMER",
+            "label": "Repeat customer with zero RTO",
+            "weight": 0.05
+          }
+        ],
+        "model_version": "v1",
+        "scored_at": "2026-11-18T14:01:50Z"
+      },
+      "next_action": "In transit",
+      "ndr_case": null,
+      "courier_awb": "AWB6820161005",
+      "attempt_count": 0,
+      "is_demo_hero": false,
+      "simulated": true,
+      "updated_at": "2026-11-18T15:01:40Z"
+    },
+    {
+      "order_id": "RS-1006",
+      "merchant_id": "kesar-demo",
+      "merchant_order_id": "KC-89006",
+      "created_at": "2026-11-18T15:25:40Z",
+      "state": "SHIPPED",
+      "customer": {
+        "customer_id": "cust_1006",
+        "name": "Arjun Gupta",
+        "phone": "+919800000008",
+        "preferred_language": "hi",
+        "prior_orders": 7,
+        "prior_rto": 0
+      },
+      "items": [
+        {
+          "sku": "KESAR-CREAM-50",
+          "name": "Kesar Glow Night Cream 50g",
+          "qty": 1,
+          "price_inr": 1299
+        }
+      ],
+      "order_value_inr": 1299,
+      "payment": {
+        "mode": "COD",
+        "status": "COD_APPROVED",
+        "amount_inr": 1299,
+        "link_id": null,
+        "link_url": null,
+        "offer_id": null,
+        "paid_at": null
+      },
+      "address": {
+        "raw": "Flat 106, Lotus Residency, MG Road, Near Central Park, New Delhi 110024",
+        "flat_house": "Flat 106",
+        "building": "Lotus Residency",
+        "street": "MG Road",
+        "landmark": "Central Park",
+        "locality": "Central",
+        "city": "New Delhi",
+        "state": "Delhi",
+        "pincode": "110024",
+        "missing_fields": [],
+        "issues": [],
+        "completeness_score": 1.0,
+        "lat": null,
+        "lng": null
+      },
+      "address_status": "VERIFIED",
+      "intent_status": "CONFIRMED",
+      "risk": {
+        "score": 0.18,
+        "band": "LOW",
+        "ml_score": 0.15,
+        "rules_score": 0.22,
+        "method": "bqml+rules",
+        "reasons": [
+          {
+            "code": "LOYAL_CUSTOMER",
+            "label": "Repeat customer with zero RTO",
+            "weight": 0.05
+          }
+        ],
+        "model_version": "v1",
+        "scored_at": "2026-11-18T15:25:50Z"
+      },
+      "next_action": "In transit",
+      "ndr_case": null,
+      "courier_awb": "AWB1100241006",
+      "attempt_count": 0,
+      "is_demo_hero": false,
+      "simulated": true,
+      "updated_at": "2026-11-18T16:25:40Z"
+    },
+    {
+      "order_id": "RS-1007",
+      "merchant_id": "kesar-demo",
+      "merchant_order_id": "KC-89007",
+      "created_at": "2026-11-18T16:49:40Z",
+      "state": "SHIPPED",
+      "customer": {
+        "customer_id": "cust_1007",
+        "name": "Kavita Joshi",
+        "phone": "+919800000003",
+        "preferred_language": "en",
+        "prior_orders": 9,
+        "prior_rto": 0
+      },
+      "items": [
+        {
+          "sku": "BHRING-OIL-200",
+          "name": "Bhringraj Hair Oil 200ml",
+          "qty": 1,
+          "price_inr": 699
+        }
+      ],
+      "order_value_inr": 699,
+      "payment": {
+        "mode": "PREPAID",
+        "status": "PAID",
+        "amount_inr": 699,
+        "link_id": null,
+        "link_url": null,
+        "offer_id": null,
+        "paid_at": "2026-11-18T16:50:40Z"
+      },
+      "address": {
+        "raw": "Flat 107, Lotus Residency, MG Road, Near Central Park, Pune 411014",
+        "flat_house": "Flat 107",
+        "building": "Lotus Residency",
+        "street": "MG Road",
+        "landmark": "Central Park",
+        "locality": "Central",
+        "city": "Pune",
+        "state": "Maharashtra",
+        "pincode": "411014",
+        "missing_fields": [],
+        "issues": [],
+        "completeness_score": 1.0,
+        "lat": null,
+        "lng": null
+      },
+      "address_status": "VERIFIED",
+      "intent_status": "CONFIRMED",
+      "risk": {
+        "score": 0.18,
+        "band": "LOW",
+        "ml_score": 0.15,
+        "rules_score": 0.22,
+        "method": "bqml+rules",
+        "reasons": [
+          {
+            "code": "LOYAL_CUSTOMER",
+            "label": "Repeat customer with zero RTO",
+            "weight": 0.05
+          }
+        ],
+        "model_version": "v1",
+        "scored_at": "2026-11-18T16:49:50Z"
+      },
+      "next_action": "In transit",
+      "ndr_case": null,
+      "courier_awb": "AWB4110141007",
+      "attempt_count": 0,
+      "is_demo_hero": false,
+      "simulated": true,
+      "updated_at": "2026-11-18T17:49:40Z"
+    },
+    {
+      "order_id": "RS-1008",
+      "merchant_id": "kesar-demo",
+      "merchant_order_id": "KC-89008",
+      "created_at": "2026-11-18T18:13:40Z",
+      "state": "READY_TO_SHIP",
+      "customer": {
+        "customer_id": "cust_1008",
+        "name": "Aditya Rao",
+        "phone": "+919800000004",
+        "preferred_language": "hi",
+        "prior_orders": 6,
+        "prior_rto": 0
+      },
+      "items": [
+        {
+          "sku": "UBTAN-PACK-100",
+          "name": "Haldi Chandan Ubtan Pack 100g",
+          "qty": 1,
+          "price_inr": 599
+        }
+      ],
+      "order_value_inr": 599,
+      "payment": {
+        "mode": "COD",
+        "status": "COD_APPROVED",
+        "amount_inr": 599,
+        "link_id": null,
+        "link_url": null,
+        "offer_id": null,
+        "paid_at": null
+      },
+      "address": {
+        "raw": "Flat 108, Lotus Residency, MG Road, Near Central Park, Mumbai 400053",
+        "flat_house": "Flat 108",
+        "building": "Lotus Residency",
+        "street": "MG Road",
+        "landmark": "Central Park",
+        "locality": "Central",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "pincode": "400053",
+        "missing_fields": [],
+        "issues": [],
+        "completeness_score": 1.0,
+        "lat": null,
+        "lng": null
+      },
+      "address_status": "VERIFIED",
+      "intent_status": "CONFIRMED",
+      "risk": {
+        "score": 0.18,
+        "band": "LOW",
+        "ml_score": 0.15,
+        "rules_score": 0.22,
+        "method": "bqml+rules",
+        "reasons": [
+          {
+            "code": "LOYAL_CUSTOMER",
+            "label": "Repeat customer with zero RTO",
+            "weight": 0.05
+          }
+        ],
+        "model_version": "v1",
+        "scored_at": "2026-11-18T18:13:50Z"
+      },
+      "next_action": "Dispatch via courier",
+      "ndr_case": null,
+      "courier_awb": null,
+      "attempt_count": 0,
+      "is_demo_hero": false,
+      "simulated": true,
+      "updated_at": "2026-11-18T19:13:40Z"
+    },
+    {
+      "order_id": "RS-1009",
+      "merchant_id": "kesar-demo",
+      "merchant_order_id": "KC-89009",
+      "created_at": "2026-11-18T19:37:40Z",
+      "state": "READY_TO_SHIP",
+      "customer": {
+        "customer_id": "cust_1009",
+        "name": "Pooja Mehta",
+        "phone": "+919800000005",
+        "preferred_language": "hi",
+        "prior_orders": 12,
+        "prior_rto": 0
+      },
+      "items": [
+        {
+          "sku": "KUM-OIL-30",
+          "name": "Kumkumadi Face Oil 30ml",
+          "qty": 1,
+          "price_inr": 1499
+        }
+      ],
+      "order_value_inr": 1499,
+      "payment": {
+        "mode": "COD",
+        "status": "COD_APPROVED",
+        "amount_inr": 1499,
+        "link_id": null,
+        "link_url": null,
+        "offer_id": null,
+        "paid_at": null
+      },
+      "address": {
+        "raw": "Flat 109, Lotus Residency, MG Road, Near Central Park, Bengaluru 560076",
+        "flat_house": "Flat 109",
+        "building": "Lotus Residency",
+        "street": "MG Road",
+        "landmark": "Central Park",
+        "locality": "Central",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "pincode": "560076",
+        "missing_fields": [],
+        "issues": [],
+        "completeness_score": 1.0,
+        "lat": null,
+        "lng": null
+      },
+      "address_status": "VERIFIED",
+      "intent_status": "CONFIRMED",
+      "risk": {
+        "score": 0.18,
+        "band": "LOW",
+        "ml_score": 0.15,
+        "rules_score": 0.22,
+        "method": "bqml+rules",
+        "reasons": [
+          {
+            "code": "LOYAL_CUSTOMER",
+            "label": "Repeat customer with zero RTO",
+            "weight": 0.05
+          }
+        ],
+        "model_version": "v1",
+        "scored_at": "2026-11-18T19:37:50Z"
+      },
+      "next_action": "Dispatch via courier",
+      "ndr_case": null,
+      "courier_awb": null,
+      "attempt_count": 0,
+      "is_demo_hero": false,
+      "simulated": true,
+      "updated_at": "2026-11-18T20:37:40Z"
+    },
+    {
+      "order_id": "RS-1010",
+      "merchant_id": "kesar-demo",
+      "merchant_order_id": "KC-89010",
+      "created_at": "2026-11-18T21:01:40Z",
+      "state": "READY_TO_SHIP",
+      "customer": {
+        "customer_id": "cust_1010",
+        "name": "Siddharth Singh",
+        "phone": "+919800000006",
+        "preferred_language": "en",
+        "prior_orders": 5,
+        "prior_rto": 0
+      },
+      "items": [
+        {
+          "sku": "ALOE-GEL-100",
+          "name": "Aloe Saffron Gel 100g",
+          "qty": 1,
+          "price_inr": 899
+        }
+      ],
+      "order_value_inr": 899,
+      "payment": {
+        "mode": "COD",
+        "status": "COD_APPROVED",
+        "amount_inr": 899,
+        "link_id": null,
+        "link_url": null,
+        "offer_id": null,
+        "paid_at": null
+      },
+      "address": {
+        "raw": "Flat 110, Lotus Residency, MG Road, Near Central Park, Pune 411045",
+        "flat_house": "Flat 110",
+        "building": "Lotus Residency",
+        "street": "MG Road",
+        "landmark": "Central Park",
+        "locality": "Central",
+        "city": "Pune",
+        "state": "Maharashtra",
+        "pincode": "411045",
+        "missing_fields": [],
+        "issues": [],
+        "completeness_score": 1.0,
+        "lat": null,
+        "lng": null
+      },
+      "address_status": "VERIFIED",
+      "intent_status": "CONFIRMED",
+      "risk": {
+        "score": 0.18,
+        "band": "LOW",
+        "ml_score": 0.15,
+        "rules_score": 0.22,
+        "method": "bqml+rules",
+        "reasons": [
+          {
+            "code": "LOYAL_CUSTOMER",
+            "label": "Repeat customer with zero RTO",
+            "weight": 0.05
+          }
+        ],
+        "model_version": "v1",
+        "scored_at": "2026-11-18T21:01:50Z"
+      },
+      "next_action": "Dispatch via courier",
+      "ndr_case": null,
+      "courier_awb": null,
+      "attempt_count": 0,
+      "is_demo_hero": false,
+      "simulated": true,
+      "updated_at": "2026-11-18T22:01:40Z"
+    },
+    {
+      "order_id": "RS-1011",
+      "merchant_id": "kesar-demo",
+      "merchant_order_id": "KC-89011",
+      "created_at": "2026-11-18T22:25:40Z",
+      "state": "AWAITING_CONFIRMATION",
+      "customer": {
+        "customer_id": "cust_1011",
+        "name": "Neha Chauhan",
+        "phone": "+919800000025",
+        "preferred_language": "hi",
+        "prior_orders": 0,
+        "prior_rto": 0
+      },
+      "items": [
+        {
+          "sku": "NEEM-WASH-150",
+          "name": "Neem Tulsi Face Wash 150ml",
+          "qty": 1,
+          "price_inr": 549
+        }
+      ],
+      "order_value_inr": 549,
+      "payment": {
+        "mode": "COD",
+        "status": "PENDING",
+        "amount_inr": 549,
+        "link_id": null,
+        "link_url": null,
+        "offer_id": null,
+        "paid_at": null
+      },
+      "address": {
+        "raw": "House 30, Civil Lines, Ahmedabad 380001",
+        "flat_house": "House 30",
+        "building": null,
+        "street": "Civil Lines",
+        "landmark": null,
+        "locality": "Civil Lines",
+        "city": "Ahmedabad",
+        "state": "Gujarat",
+        "pincode": "380001",
+        "missing_fields": [
+          "landmark"
+        ],
+        "issues": [],
+        "completeness_score": 0.75,
+        "lat": null,
+        "lng": null
+      },
+      "address_status": "NEEDS_REVIEW",
+      "intent_status": "UNKNOWN",
+      "risk": {
+        "score": 0.45,
+        "band": "MEDIUM",
+        "ml_score": 0.42,
+        "rules_score": 0.48,
+        "method": "bqml+rules",
+        "reasons": [
+          {
+            "code": "COD_PAYMENT",
+            "label": "Cash on delivery",
+            "weight": 0.2
+          },
+          {
+            "code": "TIER1_PINCODE",
+            "label": "Moderate historical RTO pincode",
+            "weight": 0.12
+          }
+        ],
+        "model_version": "v1",
+        "scored_at": "2026-11-18T22:25:50Z"
+      },
+      "next_action": "Await WhatsApp confirmation",
+      "ndr_case": null,
+      "courier_awb": null,
+      "attempt_count": 0,
+      "is_demo_hero": false,
+      "simulated": true,
+      "updated_at": "2026-11-18T23:25:40Z"
+    },
+    {
+      "order_id": "RS-1012",
+      "merchant_id": "kesar-demo",
+      "merchant_order_id": "KC-89012",
+      "created_at": "2026-11-18T23:49:40Z",
+      "state": "AWAITING_CONFIRMATION",
+      "customer": {
+        "customer_id": "cust_1012",
+        "name": "Karan Bhat",
+        "phone": "+919800000026",
+        "preferred_language": "hi",
+        "prior_orders": 0,
+        "prior_rto": 0
+      },
+      "items": [
+        {
+          "sku": "ASHWA-CAP-60",
+          "name": "Ashwagandha Vitality Capsules 60ct",
+          "qty": 1,
+          "price_inr": 799
+        }
+      ],
+      "order_value_inr": 799,
+      "payment": {
+        "mode": "COD",
+        "status": "PENDING",
+        "amount_inr": 799,
+        "link_id": null,
+        "link_url": null,
+        "offer_id": null,
+        "paid_at": null
+      },
+      "address": {
+        "raw": "House 31, Civil Lines, Nagpur 440010",
+        "flat_house": "House 31",
+        "building": null,
+        "street": "Civil Lines",
+        "landmark": "City Mall",
+        "locality": "Civil Lines",
+        "city": "Nagpur",
+        "state": "Maharashtra",
+        "pincode": "440010",
+        "missing_fields": [],
+        "issues": [],
+        "completeness_score": 0.9,
+        "lat": null,
+        "lng": null
+      },
+      "address_status": "VERIFIED",
+      "intent_status": "UNKNOWN",
+      "risk": {
+        "score": 0.45,
+        "band": "MEDIUM",
+        "ml_score": 0.42,
+        "rules_score": 0.48,
+        "method": "bqml+rules",
+        "reasons": [
+          {
+            "code": "COD_PAYMENT",
+            "label": "Cash on delivery",
+            "weight": 0.2
+          },
+          {
+            "code": "TIER1_PINCODE",
+            "label": "Moderate historical RTO pincode",
+            "weight": 0.12
+          }
+        ],
+        "model_version": "v1",
+        "scored_at": "2026-11-18T23:49:50Z"
+      },
+      "next_action": "Await WhatsApp confirmation",
+      "ndr_case": null,
+      "courier_awb": null,
+      "attempt_count": 0,
+      "is_demo_hero": false,
+      "simulated": true,
+      "updated_at": "2026-11-19T00:49:40Z"
+    },
+    {
+      "order_id": "RS-1013",
+      "merchant_id": "kesar-demo",
+      "merchant_order_id": "KC-89013",
+      "created_at": "2026-11-19T01:13:40Z",
+      "state": "AWAITING_CONFIRMATION",
+      "customer": {
+        "customer_id": "cust_1013",
+        "name": "Divya Desai",
+        "phone": "+919800000027",
+        "preferred_language": "en",
+        "prior_orders": 0,
+        "prior_rto": 0
+      },
+      "items": [
+        {
+          "sku": "ROSE-MIST-100",
+          "name": "Kannauj Rose Water Mist 100ml",
+          "qty": 1,
+          "price_inr": 449
+        }
+      ],
+      "order_value_inr": 449,
+      "payment": {
+        "mode": "COD",
+        "status": "PENDING",
+        "amount_inr": 449,
+        "link_id": null,
+        "link_url": null,
+        "offer_id": null,
+        "paid_at": null
+      },
+      "address": {
+        "raw": "House 32, Civil Lines, Jaipur 302001",
+        "flat_house": "House 32",
+        "building": null,
+        "street": "Civil Lines",
+        "landmark": null,
+        "locality": "Civil Lines",
+        "city": "Jaipur",
+        "state": "Rajasthan",
+        "pincode": "302001",
+        "missing_fields": [
+          "landmark"
+        ],
+        "issues": [],
+        "completeness_score": 0.75,
+        "lat": null,
+        "lng": null
+      },
+      "address_status": "NEEDS_REVIEW",
+      "intent_status": "UNKNOWN",
+      "risk": {
+        "score": 0.45,
+        "band": "MEDIUM",
+        "ml_score": 0.42,
+        "rules_score": 0.48,
+        "method": "bqml+rules",
+        "reasons": [
+          {
+            "code": "COD_PAYMENT",
+            "label": "Cash on delivery",
+            "weight": 0.2
+          },
+          {
+            "code": "TIER1_PINCODE",
+            "label": "Moderate historical RTO pincode",
+            "weight": 0.12
+          }
+        ],
+        "model_version": "v1",
+        "scored_at": "2026-11-19T01:13:50Z"
+      },
+      "next_action": "Await WhatsApp confirmation",
+      "ndr_case": null,
+      "courier_awb": null,
+      "attempt_count": 0,
+      "is_demo_hero": false,
+      "simulated": true,
+      "updated_at": "2026-11-19T02:13:40Z"
+    },
+    {
+      "order_id": "RS-1014",
+      "merchant_id": "kesar-demo",
+      "merchant_order_id": "KC-89014",
+      "created_at": "2026-11-19T02:37:40Z",
+      "state": "AWAITING_CONFIRMATION",
+      "customer": {
+        "customer_id": "cust_1014",
+        "name": "Nikhil Agarwal",
+        "phone": "+919800000028",
+        "preferred_language": "hi",
+        "prior_orders": 0,
+        "prior_rto": 0
+      },
+      "items": [
+        {
+          "sku": "KESAR-CREAM-50",
+          "name": "Kesar Glow Night Cream 50g",
+          "qty": 1,
+          "price_inr": 1299
+        }
+      ],
+      "order_value_inr": 1299,
+      "payment": {
+        "mode": "COD",
+        "status": "PENDING",
+        "amount_inr": 1299,
+        "link_id": null,
+        "link_url": null,
+        "offer_id": null,
+        "paid_at": null
+      },
+      "address": {
+        "raw": "House 33, Civil Lines, Lucknow 226010",
+        "flat_house": "House 33",
+        "building": null,
+        "street": "Civil Lines",
+        "landmark": "City Mall",
+        "locality": "Civil Lines",
+        "city": "Lucknow",
+        "state": "Uttar Pradesh",
+        "pincode": "226010",
+        "missing_fields": [],
+        "issues": [],
+        "completeness_score": 0.9,
+        "lat": null,
+        "lng": null
+      },
+      "address_status": "VERIFIED",
+      "intent_status": "UNKNOWN",
+      "risk": {
+        "score": 0.45,
+        "band": "MEDIUM",
+        "ml_score": 0.42,
+        "rules_score": 0.48,
+        "method": "bqml+rules",
+        "reasons": [
+          {
+            "code": "COD_PAYMENT",
+            "label": "Cash on delivery",
+            "weight": 0.2
+          },
+          {
+            "code": "TIER1_PINCODE",
+            "label": "Moderate historical RTO pincode",
+            "weight": 0.12
+          }
+        ],
+        "model_version": "v1",
+        "scored_at": "2026-11-19T02:37:50Z"
+      },
+      "next_action": "Await WhatsApp confirmation",
+      "ndr_case": null,
+      "courier_awb": null,
+      "attempt_count": 0,
+      "is_demo_hero": false,
+      "simulated": true,
+      "updated_at": "2026-11-19T03:37:40Z"
+    },
+    {
+      "order_id": "RS-1015",
+      "merchant_id": "kesar-demo",
+      "merchant_order_id": "KC-89015",
+      "created_at": "2026-11-19T04:01:40Z",
+      "state": "AWAITING_CONFIRMATION",
+      "customer": {
+        "customer_id": "cust_1015",
+        "name": "Ritu Menon",
+        "phone": "+919800000029",
+        "preferred_language": "hi",
+        "prior_orders": 0,
+        "prior_rto": 0
+      },
+      "items": [
+        {
+          "sku": "BHRING-OIL-200",
+          "name": "Bhringraj Hair Oil 200ml",
+          "qty": 1,
+          "price_inr": 699
+        }
+      ],
+      "order_value_inr": 699,
+      "payment": {
+        "mode": "COD",
+        "status": "PENDING",
+        "amount_inr": 699,
+        "link_id": null,
+        "link_url": null,
+        "offer_id": null,
+        "paid_at": null
+      },
+      "address": {
+        "raw": "House 34, Civil Lines, Indore 452001",
+        "flat_house": "House 34",
+        "building": null,
+        "street": "Civil Lines",
+        "landmark": null,
+        "locality": "Civil Lines",
+        "city": "Indore",
+        "state": "Madhya Pradesh",
+        "pincode": "452001",
+        "missing_fields": [
+          "landmark"
+        ],
+        "issues": [],
+        "completeness_score": 0.75,
+        "lat": null,
+        "lng": null
+      },
+      "address_status": "NEEDS_REVIEW",
+      "intent_status": "UNKNOWN",
+      "risk": {
+        "score": 0.45,
+        "band": "MEDIUM",
+        "ml_score": 0.42,
+        "rules_score": 0.48,
+        "method": "bqml+rules",
+        "reasons": [
+          {
+            "code": "COD_PAYMENT",
+            "label": "Cash on delivery",
+            "weight": 0.2
+          },
+          {
+            "code": "TIER1_PINCODE",
+            "label": "Moderate historical RTO pincode",
+            "weight": 0.12
+          }
+        ],
+        "model_version": "v1",
+        "scored_at": "2026-11-19T04:01:50Z"
+      },
+      "next_action": "Await WhatsApp confirmation",
+      "ndr_case": null,
+      "courier_awb": null,
+      "attempt_count": 0,
+      "is_demo_hero": false,
+      "simulated": true,
+      "updated_at": "2026-11-19T05:01:40Z"
+    },
+    {
+      "order_id": "RS-1016",
+      "merchant_id": "kesar-demo",
+      "merchant_order_id": "KC-89016",
+      "created_at": "2026-11-19T05:25:40Z",
+      "state": "AWAITING_CONFIRMATION",
+      "customer": {
+        "customer_id": "cust_1016",
+        "name": "Amit Sharma",
+        "phone": "+919800000030",
+        "preferred_language": "en",
+        "prior_orders": 0,
+        "prior_rto": 0
+      },
+      "items": [
+        {
+          "sku": "UBTAN-PACK-100",
+          "name": "Haldi Chandan Ubtan Pack 100g",
+          "qty": 1,
+          "price_inr": 599
+        }
+      ],
+      "order_value_inr": 599,
+      "payment": {
+        "mode": "COD",
+        "status": "PENDING",
+        "amount_inr": 599,
+        "link_id": null,
+        "link_url": null,
+        "offer_id": null,
+        "paid_at": null
+      },
+      "address": {
+        "raw": "House 35, Civil Lines, New Delhi 110059",
+        "flat_house": "House 35",
+        "building": null,
+        "street": "Civil Lines",
+        "landmark": "City Mall",
+        "locality": "Civil Lines",
+        "city": "New Delhi",
+        "state": "Delhi",
+        "pincode": "110059",
+        "missing_fields": [],
+        "issues": [],
+        "completeness_score": 0.9,
+        "lat": null,
+        "lng": null
+      },
+      "address_status": "VERIFIED",
+      "intent_status": "UNKNOWN",
+      "risk": {
+        "score": 0.45,
+        "band": "MEDIUM",
+        "ml_score": 0.42,
+        "rules_score": 0.48,
+        "method": "bqml+rules",
+        "reasons": [
+          {
+            "code": "COD_PAYMENT",
+            "label": "Cash on delivery",
+            "weight": 0.2
+          },
+          {
+            "code": "TIER1_PINCODE",
+            "label": "Moderate historical RTO pincode",
+            "weight": 0.12
+          }
+        ],
+        "model_version": "v1",
+        "scored_at": "2026-11-19T05:25:50Z"
+      },
+      "next_action": "Await WhatsApp confirmation",
+      "ndr_case": null,
+      "courier_awb": null,
+      "attempt_count": 0,
+      "is_demo_hero": false,
+      "simulated": true,
+      "updated_at": "2026-11-19T06:25:40Z"
+    },
+    {
+      "order_id": "RS-1017",
+      "merchant_id": "kesar-demo",
+      "merchant_order_id": "KC-89017",
+      "created_at": "2026-11-19T06:49:40Z",
+      "state": "AWAITING_CONFIRMATION",
+      "customer": {
+        "customer_id": "cust_1017",
+        "name": "Shreya Patel",
+        "phone": "+919800000031",
+        "preferred_language": "hi",
+        "prior_orders": 0,
+        "prior_rto": 0
+      },
+      "items": [
+        {
+          "sku": "KUM-OIL-30",
+          "name": "Kumkumadi Face Oil 30ml",
+          "qty": 1,
+          "price_inr": 1499
+        }
+      ],
+      "order_value_inr": 1499,
+      "payment": {
+        "mode": "COD",
+        "status": "PENDING",
+        "amount_inr": 1499,
+        "link_id": null,
+        "link_url": null,
+        "offer_id": null,
+        "paid_at": null
+      },
+      "address": {
+        "raw": "House 36, Civil Lines, New Delhi 110092",
+        "flat_house": "House 36",
+        "building": null,
+        "street": "Civil Lines",
+        "landmark": null,
+        "locality": "Civil Lines",
+        "city": "New Delhi",
+        "state": "Delhi",
+        "pincode": "110092",
+        "missing_fields": [
+          "landmark"
+        ],
+        "issues": [],
+        "completeness_score": 0.75,
+        "lat": null,
+        "lng": null
+      },
+      "address_status": "NEEDS_REVIEW",
+      "intent_status": "UNKNOWN",
+      "risk": {
+        "score": 0.45,
+        "band": "MEDIUM",
+        "ml_score": 0.42,
+        "rules_score": 0.48,
+        "method": "bqml+rules",
+        "reasons": [
+          {
+            "code": "COD_PAYMENT",
+            "label": "Cash on delivery",
+            "weight": 0.2
+          },
+          {
+            "code": "TIER1_PINCODE",
+            "label": "Moderate historical RTO pincode",
+            "weight": 0.12
+          }
+        ],
+        "model_version": "v1",
+        "scored_at": "2026-11-19T06:49:50Z"
+      },
+      "next_action": "Await WhatsApp confirmation",
+      "ndr_case": null,
+      "courier_awb": null,
+      "attempt_count": 0,
+      "is_demo_hero": false,
+      "simulated": true,
+      "updated_at": "2026-11-19T07:49:40Z"
+    },
+    {
+      "order_id": "RS-1018",
+      "merchant_id": "kesar-demo",
+      "merchant_order_id": "KC-89018",
+      "created_at": "2026-11-19T08:13:40Z",
+      "state": "AWAITING_CONFIRMATION",
+      "customer": {
+        "customer_id": "cust_1018",
+        "name": "Manish Iyer",
+        "phone": "+919800000032",
+        "preferred_language": "hi",
+        "prior_orders": 0,
+        "prior_rto": 0
+      },
+      "items": [
+        {
+          "sku": "ALOE-GEL-100",
+          "name": "Aloe Saffron Gel 100g",
+          "qty": 1,
+          "price_inr": 899
+        }
+      ],
+      "order_value_inr": 899,
+      "payment": {
+        "mode": "COD",
+        "status": "PENDING",
+        "amount_inr": 899,
+        "link_id": null,
+        "link_url": null,
+        "offer_id": null,
+        "paid_at": null
+      },
+      "address": {
+        "raw": "House 37, Civil Lines, Nagpur 440012",
+        "flat_house": "House 37",
+        "building": null,
+        "street": "Civil Lines",
+        "landmark": "City Mall",
+        "locality": "Civil Lines",
+        "city": "Nagpur",
+        "state": "Maharashtra",
+        "pincode": "440012",
+        "missing_fields": [],
+        "issues": [],
+        "completeness_score": 0.9,
+        "lat": null,
+        "lng": null
+      },
+      "address_status": "VERIFIED",
+      "intent_status": "UNKNOWN",
+      "risk": {
+        "score": 0.45,
+        "band": "MEDIUM",
+        "ml_score": 0.42,
+        "rules_score": 0.48,
+        "method": "bqml+rules",
+        "reasons": [
+          {
+            "code": "COD_PAYMENT",
+            "label": "Cash on delivery",
+            "weight": 0.2
+          },
+          {
+            "code": "TIER1_PINCODE",
+            "label": "Moderate historical RTO pincode",
+            "weight": 0.12
+          }
+        ],
+        "model_version": "v1",
+        "scored_at": "2026-11-19T08:13:50Z"
+      },
+      "next_action": "Await WhatsApp confirmation",
+      "ndr_case": null,
+      "courier_awb": null,
+      "attempt_count": 0,
+      "is_demo_hero": false,
+      "simulated": true,
+      "updated_at": "2026-11-19T09:13:40Z"
+    },
+    {
+      "order_id": "RS-1019",
+      "merchant_id": "kesar-demo",
+      "merchant_order_id": "KC-89019",
+      "created_at": "2026-11-19T09:37:40Z",
+      "state": "AWAITING_CALL",
+      "customer": {
+        "customer_id": "cust_1019",
+        "name": "Tanvi Nair",
+        "phone": "+919800000009",
+        "preferred_language": "en",
+        "prior_orders": 2,
+        "prior_rto": 1
+      },
+      "items": [
+        {
+          "sku": "NEEM-WASH-150",
+          "name": "Neem Tulsi Face Wash 150ml",
+          "qty": 1,
+          "price_inr": 549
+        }
+      ],
+      "order_value_inr": 549,
+      "payment": {
+        "mode": "COD",
+        "status": "PENDING",
+        "amount_inr": 549,
+        "link_id": null,
+        "link_url": null,
+        "offer_id": null,
+        "paid_at": null
+      },
+      "address": {
+        "raw": "Near Bus Stand, Main Bazaar, Daltonganj 822101",
+        "flat_house": null,
+        "building": null,
+        "street": "Main Bazaar",
+        "landmark": "Bus Stand",
+        "locality": "Main Bazaar",
+        "city": "Daltonganj",
+        "state": "Jharkhand",
+        "pincode": "822101",
+        "missing_fields": [
+          "flat_house",
+          "building"
+        ],
+        "issues": [
+          "HIGH_RTO_PINCODE"
+        ],
+        "completeness_score": 0.5,
+        "lat": null,
+        "lng": null
+      },
+      "address_status": "INCOMPLETE",
+      "intent_status": "UNKNOWN",
+      "risk": {
+        "score": 0.71,
+        "band": "HIGH",
+        "ml_score": 0.68,
+        "rules_score": 0.74,
+        "method": "bqml+rules",
+        "reasons": [
+          {
+            "code": "COD_PAYMENT",
+            "label": "Cash on delivery",
+            "weight": 0.2
+          },
+          {
+            "code": "TIER2_PINCODE",
+            "label": "High historical RTO pincode",
+            "weight": 0.18
+          },
+          {
+            "code": "ADDRESS_MISSING_FLAT",
+            "label": "Flat / house number missing",
+            "weight": 0.15
+          }
+        ],
+        "model_version": "v1",
+        "scored_at": "2026-11-19T09:37:50Z"
+      },
+      "next_action": "Call customer (HIGH risk)",
+      "ndr_case": null,
+      "courier_awb": null,
+      "attempt_count": 0,
+      "is_demo_hero": false,
+      "simulated": true,
+      "updated_at": "2026-11-19T10:37:40Z"
+    },
+    {
+      "order_id": "RS-1020",
+      "merchant_id": "kesar-demo",
+      "merchant_order_id": "KC-89020",
+      "created_at": "2026-11-19T11:01:40Z",
+      "state": "AWAITING_CALL",
+      "customer": {
+        "customer_id": "cust_1020",
+        "name": "Suresh Kulkarni",
+        "phone": "+919800000010",
+        "preferred_language": "hi",
+        "prior_orders": 3,
+        "prior_rto": 1
+      },
+      "items": [
+        {
+          "sku": "ASHWA-CAP-60",
+          "name": "Ashwagandha Vitality Capsules 60ct",
+          "qty": 1,
+          "price_inr": 799
+        }
+      ],
+      "order_value_inr": 799,
+      "payment": {
+        "mode": "COD",
+        "status": "PENDING",
+        "amount_inr": 799,
+        "link_id": null,
+        "link_url": null,
+        "offer_id": null,
+        "paid_at": null
+      },
+      "address": {
+        "raw": "Near Bus Stand, Main Bazaar, Patna 800020",
+        "flat_house": null,
+        "building": null,
+        "street": "Main Bazaar",
+        "landmark": "Bus Stand",
+        "locality": "Main Bazaar",
+        "city": "Patna",
+        "state": "Bihar",
+        "pincode": "800020",
+        "missing_fields": [
+          "flat_house",
+          "building"
+        ],
+        "issues": [
+          "HIGH_RTO_PINCODE"
+        ],
+        "completeness_score": 0.5,
+        "lat": null,
+        "lng": null
+      },
+      "address_status": "INCOMPLETE",
+      "intent_status": "UNKNOWN",
+      "risk": {
+        "score": 0.71,
+        "band": "HIGH",
+        "ml_score": 0.68,
+        "rules_score": 0.74,
+        "method": "bqml+rules",
+        "reasons": [
+          {
+            "code": "COD_PAYMENT",
+            "label": "Cash on delivery",
+            "weight": 0.2
+          },
+          {
+            "code": "TIER2_PINCODE",
+            "label": "High historical RTO pincode",
+            "weight": 0.18
+          },
+          {
+            "code": "ADDRESS_MISSING_FLAT",
+            "label": "Flat / house number missing",
+            "weight": 0.15
+          }
+        ],
+        "model_version": "v1",
+        "scored_at": "2026-11-19T11:01:50Z"
+      },
+      "next_action": "Call customer (HIGH risk)",
+      "ndr_case": null,
+      "courier_awb": null,
+      "attempt_count": 0,
+      "is_demo_hero": false,
+      "simulated": true,
+      "updated_at": "2026-11-19T12:01:40Z"
+    },
+    {
+      "order_id": "RS-1021",
+      "merchant_id": "kesar-demo",
+      "merchant_order_id": "KC-89021",
+      "created_at": "2026-11-19T12:25:40Z",
+      "state": "AWAITING_CALL",
+      "customer": {
+        "customer_id": "cust_1021",
+        "name": "Aarti Gupta",
+        "phone": "+919800000009",
+        "preferred_language": "hi",
+        "prior_orders": 2,
+        "prior_rto": 1
+      },
+      "items": [
+        {
+          "sku": "ROSE-MIST-100",
+          "name": "Kannauj Rose Water Mist 100ml",
+          "qty": 1,
+          "price_inr": 449
+        }
+      ],
+      "order_value_inr": 449,
+      "payment": {
+        "mode": "COD",
+        "status": "PENDING",
+        "amount_inr": 449,
+        "link_id": null,
+        "link_url": null,
+        "offer_id": null,
+        "paid_at": null
+      },
+      "address": {
+        "raw": "Near Bus Stand, Main Bazaar, Ranchi 834001",
+        "flat_house": null,
+        "building": null,
+        "street": "Main Bazaar",
+        "landmark": "Bus Stand",
+        "locality": "Main Bazaar",
+        "city": "Ranchi",
+        "state": "Jharkhand",
+        "pincode": "834001",
+        "missing_fields": [
+          "flat_house",
+          "building"
+        ],
+        "issues": [
+          "HIGH_RTO_PINCODE"
+        ],
+        "completeness_score": 0.5,
+        "lat": null,
+        "lng": null
+      },
+      "address_status": "INCOMPLETE",
+      "intent_status": "UNKNOWN",
+      "risk": {
+        "score": 0.71,
+        "band": "HIGH",
+        "ml_score": 0.68,
+        "rules_score": 0.74,
+        "method": "bqml+rules",
+        "reasons": [
+          {
+            "code": "COD_PAYMENT",
+            "label": "Cash on delivery",
+            "weight": 0.2
+          },
+          {
+            "code": "TIER2_PINCODE",
+            "label": "High historical RTO pincode",
+            "weight": 0.18
+          },
+          {
+            "code": "ADDRESS_MISSING_FLAT",
+            "label": "Flat / house number missing",
+            "weight": 0.15
+          }
+        ],
+        "model_version": "v1",
+        "scored_at": "2026-11-19T12:25:50Z"
+      },
+      "next_action": "Call customer (HIGH risk)",
+      "ndr_case": null,
+      "courier_awb": null,
+      "attempt_count": 0,
+      "is_demo_hero": false,
+      "simulated": true,
+      "updated_at": "2026-11-19T13:25:40Z"
+    },
+    {
+      "order_id": "RS-1022",
+      "merchant_id": "kesar-demo",
+      "merchant_order_id": "KC-89022",
+      "created_at": "2026-11-19T13:49:40Z",
+      "state": "AWAITING_CALL",
+      "customer": {
+        "customer_id": "cust_1022",
+        "name": "Deepak Joshi",
+        "phone": "+919800000010",
+        "preferred_language": "en",
+        "prior_orders": 3,
+        "prior_rto": 1
+      },
+      "items": [
+        {
+          "sku": "KESAR-CREAM-50",
+          "name": "Kesar Glow Night Cream 50g",
+          "qty": 1,
+          "price_inr": 1299
+        }
+      ],
+      "order_value_inr": 1299,
+      "payment": {
+        "mode": "COD",
+        "status": "PENDING",
+        "amount_inr": 1299,
+        "link_id": null,
+        "link_url": null,
+        "offer_id": null,
+        "paid_at": null
+      },
+      "address": {
+        "raw": "Near Bus Stand, Main Bazaar, Patna 800001",
+        "flat_house": null,
+        "building": null,
+        "street": "Main Bazaar",
+        "landmark": "Bus Stand",
+        "locality": "Main Bazaar",
+        "city": "Patna",
+        "state": "Bihar",
+        "pincode": "800001",
+        "missing_fields": [
+          "flat_house",
+          "building"
+        ],
+        "issues": [
+          "HIGH_RTO_PINCODE"
+        ],
+        "completeness_score": 0.5,
+        "lat": null,
+        "lng": null
+      },
+      "address_status": "INCOMPLETE",
+      "intent_status": "UNKNOWN",
+      "risk": {
+        "score": 0.71,
+        "band": "HIGH",
+        "ml_score": 0.68,
+        "rules_score": 0.74,
+        "method": "bqml+rules",
+        "reasons": [
+          {
+            "code": "COD_PAYMENT",
+            "label": "Cash on delivery",
+            "weight": 0.2
+          },
+          {
+            "code": "TIER2_PINCODE",
+            "label": "High historical RTO pincode",
+            "weight": 0.18
+          },
+          {
+            "code": "ADDRESS_MISSING_FLAT",
+            "label": "Flat / house number missing",
+            "weight": 0.15
+          }
+        ],
+        "model_version": "v1",
+        "scored_at": "2026-11-19T13:49:50Z"
+      },
+      "next_action": "Call customer (HIGH risk)",
+      "ndr_case": null,
+      "courier_awb": null,
+      "attempt_count": 0,
+      "is_demo_hero": false,
+      "simulated": true,
+      "updated_at": "2026-11-19T14:49:40Z"
+    },
+    {
+      "order_id": "RS-1023",
+      "merchant_id": "kesar-demo",
+      "merchant_order_id": "KC-89023",
+      "created_at": "2026-11-19T15:13:40Z",
+      "state": "HELD_FOR_REVIEW",
+      "customer": {
+        "customer_id": "cust_1023",
+        "name": "Nandini Rao",
+        "phone": "+919800000011",
+        "preferred_language": "hi",
+        "prior_orders": 3,
+        "prior_rto": 2
+      },
+      "items": [
+        {
+          "sku": "BHRING-OIL-200",
+          "name": "Bhringraj Hair Oil 200ml",
+          "qty": 1,
+          "price_inr": 699
+        }
+      ],
+      "order_value_inr": 699,
+      "payment": {
+        "mode": "COD",
+        "status": "PENDING",
+        "amount_inr": 699,
+        "link_id": null,
+        "link_url": null,
+        "offer_id": null,
+        "paid_at": null
+      },
+      "address": {
+        "raw": "B-32, Station Road, Near Clock Tower, Motihari 845401",
+        "flat_house": "B-32",
+        "building": null,
+        "street": "Station Road",
+        "landmark": "Clock Tower",
+        "locality": "Station Road",
+        "city": "Motihari",
+        "state": "Bihar",
+        "pincode": "845401",
+        "missing_fields": [],
+        "issues": [],
+        "completeness_score": 0.9,
+        "lat": null,
+        "lng": null
+      },
+      "address_status": "VERIFIED",
+      "intent_status": "UNKNOWN",
+      "risk": {
+        "score": 0.9,
+        "band": "VERY_HIGH",
+        "ml_score": 0.88,
+        "rules_score": 0.92,
+        "method": "bqml+rules",
+        "reasons": [
+          {
+            "code": "PRIOR_RTO_HISTORY",
+            "label": "Multiple prior RTOs on phone",
+            "weight": 0.35
+          },
+          {
+            "code": "COD_PAYMENT",
+            "label": "Cash on delivery",
+            "weight": 0.2
+          },
+          {
+            "code": "TIER2_PINCODE",
+            "label": "High historical RTO pincode",
+            "weight": 0.18
+          }
+        ],
+        "model_version": "v1",
+        "scored_at": "2026-11-19T15:13:50Z"
+      },
+      "next_action": "Manual merchant review",
+      "ndr_case": null,
+      "courier_awb": null,
+      "attempt_count": 0,
+      "is_demo_hero": false,
+      "simulated": true,
+      "updated_at": "2026-11-19T16:13:40Z"
+    },
+    {
+      "order_id": "RS-1024",
+      "merchant_id": "kesar-demo",
+      "merchant_order_id": "KC-89024",
+      "created_at": "2026-11-19T16:37:40Z",
+      "state": "HELD_FOR_REVIEW",
+      "customer": {
+        "customer_id": "cust_1024",
+        "name": "Rajesh Mehta",
+        "phone": "+919800000012",
+        "preferred_language": "hi",
+        "prior_orders": 2,
+        "prior_rto": 2
+      },
+      "items": [
+        {
+          "sku": "UBTAN-PACK-100",
+          "name": "Haldi Chandan Ubtan Pack 100g",
+          "qty": 1,
+          "price_inr": 599
+        }
+      ],
+      "order_value_inr": 599,
+      "payment": {
+        "mode": "COD",
+        "status": "PENDING",
+        "amount_inr": 599,
+        "link_id": null,
+        "link_url": null,
+        "offer_id": null,
+        "paid_at": null
+      },
+      "address": {
+        "raw": "B-33, Station Road, Near Clock Tower, Jhansi 284001",
+        "flat_house": "B-33",
+        "building": null,
+        "street": "Station Road",
+        "landmark": "Clock Tower",
+        "locality": "Station Road",
+        "city": "Jhansi",
+        "state": "Uttar Pradesh",
+        "pincode": "284001",
+        "missing_fields": [],
+        "issues": [],
+        "completeness_score": 0.9,
+        "lat": null,
+        "lng": null
+      },
+      "address_status": "VERIFIED",
+      "intent_status": "UNKNOWN",
+      "risk": {
+        "score": 0.9,
+        "band": "VERY_HIGH",
+        "ml_score": 0.88,
+        "rules_score": 0.92,
+        "method": "bqml+rules",
+        "reasons": [
+          {
+            "code": "PRIOR_RTO_HISTORY",
+            "label": "Multiple prior RTOs on phone",
+            "weight": 0.35
+          },
+          {
+            "code": "COD_PAYMENT",
+            "label": "Cash on delivery",
+            "weight": 0.2
+          },
+          {
+            "code": "TIER2_PINCODE",
+            "label": "High historical RTO pincode",
+            "weight": 0.18
+          }
+        ],
+        "model_version": "v1",
+        "scored_at": "2026-11-19T16:37:50Z"
+      },
+      "next_action": "Manual merchant review",
+      "ndr_case": null,
+      "courier_awb": null,
+      "attempt_count": 0,
+      "is_demo_hero": false,
+      "simulated": true,
+      "updated_at": "2026-11-19T17:37:40Z"
+    },
+    {
+      "order_id": "RS-1025",
+      "merchant_id": "kesar-demo",
+      "merchant_order_id": "KC-89025",
+      "created_at": "2026-11-19T18:01:40Z",
+      "state": "NDR",
+      "customer": {
+        "customer_id": "cust_1025",
+        "name": "Swati Singh",
+        "phone": "+919800000039",
+        "preferred_language": "en",
+        "prior_orders": 0,
+        "prior_rto": 0
+      },
+      "items": [
+        {
+          "sku": "KUM-OIL-30",
+          "name": "Kumkumadi Face Oil 30ml",
+          "qty": 1,
+          "price_inr": 1499
+        }
+      ],
+      "order_value_inr": 1499,
+      "payment": {
+        "mode": "COD",
+        "status": "COD_APPROVED",
+        "amount_inr": 1499,
+        "link_id": null,
+        "link_url": null,
+        "offer_id": null,
+        "paid_at": null
+      },
+      "address": {
+        "raw": "B-34, Station Road, Near Clock Tower, Lucknow 226010",
+        "flat_house": "B-34",
+        "building": null,
+        "street": "Station Road",
+        "landmark": "Clock Tower",
+        "locality": "Station Road",
+        "city": "Lucknow",
+        "state": "Uttar Pradesh",
+        "pincode": "226010",
+        "missing_fields": [],
+        "issues": [],
+        "completeness_score": 0.9,
+        "lat": null,
+        "lng": null
+      },
+      "address_status": "VERIFIED",
+      "intent_status": "CONFIRMED",
+      "risk": {
+        "score": 0.45,
+        "band": "MEDIUM",
+        "ml_score": 0.42,
+        "rules_score": 0.48,
+        "method": "bqml+rules",
+        "reasons": [
+          {
+            "code": "COD_PAYMENT",
+            "label": "Cash on delivery",
+            "weight": 0.2
+          },
+          {
+            "code": "TIER1_PINCODE",
+            "label": "Moderate historical RTO pincode",
+            "weight": 0.12
+          }
+        ],
+        "model_version": "v1",
+        "scored_at": "2026-11-19T18:01:50Z"
+      },
+      "next_action": "Recover NDR via voice/WhatsApp",
+      "ndr_case": {
+        "case_id": "NDR-1025",
+        "order_id": "RS-1025",
+        "status": "OPEN",
+        "attempts": [
+          {
+            "attempt_no": 1,
+            "reason": "CUSTOMER_UNAVAILABLE",
+            "courier_event_id": "ce_1025_1",
+            "ts": "2026-11-20T12:01:40Z"
+          }
+        ],
+        "customer_statement": null,
+        "dispute_id": null,
+        "reattempt_requested_for": null,
+        "early_rto_requested": false
+      },
+      "courier_awb": "AWB2260101025",
+      "attempt_count": 1,
+      "is_demo_hero": false,
+      "simulated": true,
+      "updated_at": "2026-11-20T14:01:40Z"
+    },
+    {
+      "order_id": "RS-1026",
+      "merchant_id": "kesar-demo",
+      "merchant_order_id": "KC-89026",
+      "created_at": "2026-11-19T19:25:40Z",
+      "state": "NDR",
+      "customer": {
+        "customer_id": "cust_1026",
+        "name": "Gaurav Chauhan",
+        "phone": "+919800000040",
+        "preferred_language": "hi",
+        "prior_orders": 0,
+        "prior_rto": 0
+      },
+      "items": [
+        {
+          "sku": "ALOE-GEL-100",
+          "name": "Aloe Saffron Gel 100g",
+          "qty": 1,
+          "price_inr": 899
+        }
+      ],
+      "order_value_inr": 899,
+      "payment": {
+        "mode": "COD",
+        "status": "COD_APPROVED",
+        "amount_inr": 899,
+        "link_id": null,
+        "link_url": null,
+        "offer_id": null,
+        "paid_at": null
+      },
+      "address": {
+        "raw": "B-35, Station Road, Near Clock Tower, Indore 452001",
+        "flat_house": "B-35",
+        "building": null,
+        "street": "Station Road",
+        "landmark": "Clock Tower",
+        "locality": "Station Road",
+        "city": "Indore",
+        "state": "Madhya Pradesh",
+        "pincode": "452001",
+        "missing_fields": [],
+        "issues": [],
+        "completeness_score": 0.9,
+        "lat": null,
+        "lng": null
+      },
+      "address_status": "VERIFIED",
+      "intent_status": "CONFIRMED",
+      "risk": {
+        "score": 0.45,
+        "band": "MEDIUM",
+        "ml_score": 0.42,
+        "rules_score": 0.48,
+        "method": "bqml+rules",
+        "reasons": [
+          {
+            "code": "COD_PAYMENT",
+            "label": "Cash on delivery",
+            "weight": 0.2
+          },
+          {
+            "code": "TIER1_PINCODE",
+            "label": "Moderate historical RTO pincode",
+            "weight": 0.12
+          }
+        ],
+        "model_version": "v1",
+        "scored_at": "2026-11-19T19:25:50Z"
+      },
+      "next_action": "Recover NDR via voice/WhatsApp",
+      "ndr_case": {
+        "case_id": "NDR-1026",
+        "order_id": "RS-1026",
+        "status": "OPEN",
+        "attempts": [
+          {
+            "attempt_no": 1,
+            "reason": "ADDRESS_NOT_FOUND",
+            "courier_event_id": "ce_1026_1",
+            "ts": "2026-11-20T13:25:40Z"
+          }
+        ],
+        "customer_statement": null,
+        "dispute_id": null,
+        "reattempt_requested_for": null,
+        "early_rto_requested": false
+      },
+      "courier_awb": "AWB4520011026",
+      "attempt_count": 1,
+      "is_demo_hero": false,
+      "simulated": true,
+      "updated_at": "2026-11-20T15:25:40Z"
+    },
+    {
+      "order_id": "RS-1027",
+      "merchant_id": "kesar-demo",
+      "merchant_order_id": "KC-89027",
+      "created_at": "2026-11-19T20:49:40Z",
+      "state": "NDR",
+      "customer": {
+        "customer_id": "cust_1027",
+        "name": "Pallavi Bhat",
+        "phone": "+919800000041",
+        "preferred_language": "hi",
+        "prior_orders": 0,
+        "prior_rto": 0
+      },
+      "items": [
+        {
+          "sku": "NEEM-WASH-150",
+          "name": "Neem Tulsi Face Wash 150ml",
+          "qty": 1,
+          "price_inr": 549
+        }
+      ],
+      "order_value_inr": 549,
+      "payment": {
+        "mode": "COD",
+        "status": "COD_APPROVED",
+        "amount_inr": 549,
+        "link_id": null,
+        "link_url": null,
+        "offer_id": null,
+        "paid_at": null
+      },
+      "address": {
+        "raw": "B-36, Station Road, Near Clock Tower, New Delhi 110059",
+        "flat_house": "B-36",
+        "building": null,
+        "street": "Station Road",
+        "landmark": "Clock Tower",
+        "locality": "Station Road",
+        "city": "New Delhi",
+        "state": "Delhi",
+        "pincode": "110059",
+        "missing_fields": [],
+        "issues": [],
+        "completeness_score": 0.9,
+        "lat": null,
+        "lng": null
+      },
+      "address_status": "VERIFIED",
+      "intent_status": "CONFIRMED",
+      "risk": {
+        "score": 0.45,
+        "band": "MEDIUM",
+        "ml_score": 0.42,
+        "rules_score": 0.48,
+        "method": "bqml+rules",
+        "reasons": [
+          {
+            "code": "COD_PAYMENT",
+            "label": "Cash on delivery",
+            "weight": 0.2
+          },
+          {
+            "code": "TIER1_PINCODE",
+            "label": "Moderate historical RTO pincode",
+            "weight": 0.12
+          }
+        ],
+        "model_version": "v1",
+        "scored_at": "2026-11-19T20:49:50Z"
+      },
+      "next_action": "Recover NDR via voice/WhatsApp",
+      "ndr_case": {
+        "case_id": "NDR-1027",
+        "order_id": "RS-1027",
+        "status": "OPEN",
+        "attempts": [
+          {
+            "attempt_no": 1,
+            "reason": "COD_NOT_READY",
+            "courier_event_id": "ce_1027_1",
+            "ts": "2026-11-20T14:49:40Z"
+          }
+        ],
+        "customer_statement": null,
+        "dispute_id": null,
+        "reattempt_requested_for": null,
+        "early_rto_requested": false
+      },
+      "courier_awb": "AWB1100591027",
+      "attempt_count": 1,
+      "is_demo_hero": false,
+      "simulated": true,
+      "updated_at": "2026-11-20T16:49:40Z"
+    },
+    {
+      "order_id": "RS-1028",
+      "merchant_id": "kesar-demo",
+      "merchant_order_id": "KC-89028",
+      "created_at": "2026-11-19T22:13:40Z",
+      "state": "RTO_INITIATED",
+      "customer": {
+        "customer_id": "cust_1028",
+        "name": "Vivek Desai",
+        "phone": "+919800000010",
+        "preferred_language": "en",
+        "prior_orders": 3,
+        "prior_rto": 1
+      },
+      "items": [
+        {
+          "sku": "ASHWA-CAP-60",
+          "name": "Ashwagandha Vitality Capsules 60ct",
+          "qty": 1,
+          "price_inr": 799
+        }
+      ],
+      "order_value_inr": 799,
+      "payment": {
+        "mode": "COD",
+        "status": "PENDING",
+        "amount_inr": 799,
+        "link_id": null,
+        "link_url": null,
+        "offer_id": null,
+        "paid_at": null
+      },
+      "address": {
+        "raw": "B-37, Station Road, Near Clock Tower, Ranchi 834001",
+        "flat_house": "B-37",
+        "building": null,
+        "street": "Station Road",
+        "landmark": "Clock Tower",
+        "locality": "Station Road",
+        "city": "Ranchi",
+        "state": "Jharkhand",
+        "pincode": "834001",
+        "missing_fields": [],
+        "issues": [],
+        "completeness_score": 0.9,
+        "lat": null,
+        "lng": null
+      },
+      "address_status": "VERIFIED",
+      "intent_status": "UNKNOWN",
+      "risk": {
+        "score": 0.71,
+        "band": "HIGH",
+        "ml_score": 0.68,
+        "rules_score": 0.74,
+        "method": "bqml+rules",
+        "reasons": [
+          {
+            "code": "COD_PAYMENT",
+            "label": "Cash on delivery",
+            "weight": 0.2
+          },
+          {
+            "code": "TIER2_PINCODE",
+            "label": "High historical RTO pincode",
+            "weight": 0.18
+          },
+          {
+            "code": "ADDRESS_MISSING_FLAT",
+            "label": "Flat / house number missing",
+            "weight": 0.15
+          }
+        ],
+        "model_version": "v1",
+        "scored_at": "2026-11-19T22:13:50Z"
+      },
+      "next_action": "Return to origin in progress",
+      "ndr_case": null,
+      "courier_awb": "AWB8340011028",
+      "attempt_count": 2,
+      "is_demo_hero": false,
+      "simulated": true,
+      "updated_at": "2026-11-20T18:13:40Z"
+    },
+    {
+      "order_id": "RS-1029",
+      "merchant_id": "kesar-demo",
+      "merchant_order_id": "KC-89029",
+      "created_at": "2026-11-19T23:37:40Z",
+      "state": "RTO_INITIATED",
+      "customer": {
+        "customer_id": "cust_1029",
+        "name": "Komal Agarwal",
+        "phone": "+919800000009",
+        "preferred_language": "hi",
+        "prior_orders": 2,
+        "prior_rto": 1
+      },
+      "items": [
+        {
+          "sku": "ROSE-MIST-100",
+          "name": "Kannauj Rose Water Mist 100ml",
+          "qty": 1,
+          "price_inr": 449
+        }
+      ],
+      "order_value_inr": 449,
+      "payment": {
+        "mode": "COD",
+        "status": "PENDING",
+        "amount_inr": 449,
+        "link_id": null,
+        "link_url": null,
+        "offer_id": null,
+        "paid_at": null
+      },
+      "address": {
+        "raw": "B-38, Station Road, Near Clock Tower, Patna 800001",
+        "flat_house": "B-38",
+        "building": null,
+        "street": "Station Road",
+        "landmark": "Clock Tower",
+        "locality": "Station Road",
+        "city": "Patna",
+        "state": "Bihar",
+        "pincode": "800001",
+        "missing_fields": [],
+        "issues": [],
+        "completeness_score": 0.9,
+        "lat": null,
+        "lng": null
+      },
+      "address_status": "VERIFIED",
+      "intent_status": "UNKNOWN",
+      "risk": {
+        "score": 0.71,
+        "band": "HIGH",
+        "ml_score": 0.68,
+        "rules_score": 0.74,
+        "method": "bqml+rules",
+        "reasons": [
+          {
+            "code": "COD_PAYMENT",
+            "label": "Cash on delivery",
+            "weight": 0.2
+          },
+          {
+            "code": "TIER2_PINCODE",
+            "label": "High historical RTO pincode",
+            "weight": 0.18
+          },
+          {
+            "code": "ADDRESS_MISSING_FLAT",
+            "label": "Flat / house number missing",
+            "weight": 0.15
+          }
+        ],
+        "model_version": "v1",
+        "scored_at": "2026-11-19T23:37:50Z"
+      },
+      "next_action": "Return to origin in progress",
+      "ndr_case": null,
+      "courier_awb": "AWB8000011029",
+      "attempt_count": 2,
+      "is_demo_hero": false,
+      "simulated": true,
+      "updated_at": "2026-11-20T19:37:40Z"
+    },
+    {
+      "order_id": "RS-1030",
+      "merchant_id": "kesar-demo",
+      "merchant_order_id": "KC-89030",
+      "created_at": "2026-11-20T01:01:40Z",
+      "state": "CANCELLED",
+      "customer": {
+        "customer_id": "cust_1030",
+        "name": "Harsh Menon",
+        "phone": "+919800000010",
+        "preferred_language": "hi",
+        "prior_orders": 3,
+        "prior_rto": 1
+      },
+      "items": [
+        {
+          "sku": "KESAR-CREAM-50",
+          "name": "Kesar Glow Night Cream 50g",
+          "qty": 1,
+          "price_inr": 1299
+        }
+      ],
+      "order_value_inr": 1299,
+      "payment": {
+        "mode": "COD",
+        "status": "PENDING",
+        "amount_inr": 1299,
+        "link_id": null,
+        "link_url": null,
+        "offer_id": null,
+        "paid_at": null
+      },
+      "address": {
+        "raw": "B-39, Station Road, Near Clock Tower, Motihari 845401",
+        "flat_house": "B-39",
+        "building": null,
+        "street": "Station Road",
+        "landmark": "Clock Tower",
+        "locality": "Station Road",
+        "city": "Motihari",
+        "state": "Bihar",
+        "pincode": "845401",
+        "missing_fields": [],
+        "issues": [],
+        "completeness_score": 0.9,
+        "lat": null,
+        "lng": null
+      },
+      "address_status": "VERIFIED",
+      "intent_status": "DECLINED",
+      "risk": {
+        "score": 0.71,
+        "band": "HIGH",
+        "ml_score": 0.68,
+        "rules_score": 0.74,
+        "method": "bqml+rules",
+        "reasons": [
+          {
+            "code": "COD_PAYMENT",
+            "label": "Cash on delivery",
+            "weight": 0.2
+          },
+          {
+            "code": "TIER2_PINCODE",
+            "label": "High historical RTO pincode",
+            "weight": 0.18
+          },
+          {
+            "code": "ADDRESS_MISSING_FLAT",
+            "label": "Flat / house number missing",
+            "weight": 0.15
+          }
+        ],
+        "model_version": "v1",
+        "scored_at": "2026-11-20T01:01:50Z"
+      },
+      "next_action": "Order cancelled",
+      "ndr_case": null,
+      "courier_awb": null,
+      "attempt_count": 0,
+      "is_demo_hero": false,
+      "simulated": true,
+      "updated_at": "2026-11-20T02:01:40Z"
+    },
+    {
+      "order_id": "RS-1042",
+      "merchant_id": "kesar-demo",
+      "merchant_order_id": "KC-88231",
+      "created_at": "2026-11-20T05:25:40Z",
+      "state": "AWAITING_CALL",
+      "customer": {
+        "customer_id": "cust_priya",
+        "name": "Priya Deshmukh",
+        "phone": "+919800000001",
+        "preferred_language": "hi",
+        "prior_orders": 0,
+        "prior_rto": 0
+      },
+      "items": [
+        {
+          "sku": "KUM-OIL-30",
+          "name": "Kumkumadi Face Oil 30ml",
+          "qty": 1,
+          "price_inr": 1499
+        }
+      ],
+      "order_value_inr": 1499,
+      "payment": {
+        "mode": "COD",
+        "status": "PENDING",
+        "amount_inr": 1499,
+        "link_id": null,
+        "link_url": null,
+        "offer_id": null,
+        "paid_at": null
+      },
+      "address": {
+        "raw": "Near Ganesh temple, Kothrud, Pune 411038",
+        "flat_house": null,
+        "building": null,
+        "street": null,
+        "landmark": "Ganesh temple",
+        "locality": "Kothrud",
+        "city": "Pune",
+        "state": "Maharashtra",
+        "pincode": "411038",
+        "missing_fields": [
+          "flat_house",
+          "building"
+        ],
+        "issues": [],
+        "completeness_score": 0.5,
+        "lat": null,
+        "lng": null
+      },
+      "address_status": "NEEDS_REVIEW",
+      "intent_status": "UNKNOWN",
+      "risk": {
+        "score": 0.72,
+        "band": "HIGH",
+        "ml_score": 0.7,
+        "rules_score": 0.75,
+        "method": "bqml+rules",
+        "reasons": [
+          {
+            "code": "ADDRESS_MISSING_FLAT",
+            "label": "Flat / house number missing",
+            "weight": 0.15
+          },
+          {
+            "code": "FIRST_ORDER",
+            "label": "First order from this customer",
+            "weight": 0.1
+          },
+          {
+            "code": "COD_PAYMENT",
+            "label": "Cash on delivery",
+            "weight": 0.2
+          },
+          {
+            "code": "ADDRESS_MISSING_BUILDING",
+            "label": "Building / society name missing",
+            "weight": 0.08
+          }
+        ],
+        "model_version": "v1",
+        "scored_at": "2026-11-20T05:25:50Z"
+      },
+      "next_action": "Call customer (HIGH risk)",
+      "ndr_case": null,
+      "courier_awb": null,
+      "attempt_count": 0,
+      "is_demo_hero": true,
+      "simulated": true,
+      "updated_at": "2026-11-20T05:25:55Z"
+    },
+    {
+      "order_id": "RS-1077",
+      "merchant_id": "kesar-demo",
+      "merchant_order_id": "KC-88277",
+      "created_at": "2026-11-19T19:25:40Z",
+      "state": "OUT_FOR_DELIVERY",
+      "customer": {
+        "customer_id": "cust_rahul",
+        "name": "Rahul Verma",
+        "phone": "+919800000002",
+        "preferred_language": "hi",
+        "prior_orders": 0,
+        "prior_rto": 0
+      },
+      "items": [
+        {
+          "sku": "ALOE-GEL-100",
+          "name": "Aloe Saffron Gel 100g",
+          "qty": 1,
+          "price_inr": 899
+        }
+      ],
+      "order_value_inr": 899,
+      "payment": {
+        "mode": "COD",
+        "status": "COD_APPROVED",
+        "amount_inr": 899,
+        "link_id": null,
+        "link_url": null,
+        "offer_id": null,
+        "paid_at": null
+      },
+      "address": {
+        "raw": "Flat 302, Shanti Apartments, 14 MG Road, near Regal Square, Indore 452001",
+        "flat_house": "Flat 302",
+        "building": "Shanti Apartments",
+        "street": "14 MG Road",
+        "landmark": "Regal Square",
+        "locality": "MG Road",
+        "city": "Indore",
+        "state": "Madhya Pradesh",
+        "pincode": "452001",
+        "missing_fields": [],
+        "issues": [],
+        "completeness_score": 1.0,
+        "lat": null,
+        "lng": null
+      },
+      "address_status": "VERIFIED",
+      "intent_status": "CONFIRMED",
+      "risk": {
+        "score": 0.41,
+        "band": "MEDIUM",
+        "ml_score": 0.39,
+        "rules_score": 0.43,
+        "method": "bqml+rules",
+        "reasons": [
+          {
+            "code": "COD_PAYMENT",
+            "label": "Cash on delivery",
+            "weight": 0.2
+          },
+          {
+            "code": "FIRST_ORDER",
+            "label": "First order from this customer",
+            "weight": 0.1
+          }
+        ],
+        "model_version": "v1",
+        "scored_at": "2026-11-19T19:25:50Z"
+      },
+      "next_action": "Out for delivery",
+      "ndr_case": null,
+      "courier_awb": "AWB4520017701",
+      "attempt_count": 0,
+      "is_demo_hero": true,
+      "simulated": true,
+      "updated_at": "2026-11-20T05:25:40Z"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev_seed_1",
+      "order_id": "RS-1001",
+      "ts": "2026-11-18T08:25:42Z",
+      "type": "ORDER_RECEIVED",
+      "title": "Order received from Kesar & Co.",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "merchant",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_2",
+      "order_id": "RS-1001",
+      "ts": "2026-11-18T08:25:46Z",
+      "type": "ADDRESS_ANALYZED",
+      "title": "Address analyzed (VERIFIED)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "gemini-3.8-flash",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_3",
+      "order_id": "RS-1001",
+      "ts": "2026-11-18T08:25:50Z",
+      "type": "RISK_SCORED",
+      "title": "Risk scored 0.18 (LOW)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "bigquery-ml",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_4",
+      "order_id": "RS-1001",
+      "ts": "2026-11-18T08:25:54Z",
+      "type": "ROUTED",
+      "title": "Routed to DELIVERED",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_5",
+      "order_id": "RS-1001",
+      "ts": "2026-11-18T10:25:40Z",
+      "type": "ORDER_SHIPPED",
+      "title": "Shipped via AWB4110011001",
+      "detail": {},
+      "channel": "COURIER",
+      "source": "courier_reported",
+      "actor": "courier-sim",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_6",
+      "order_id": "RS-1001",
+      "ts": "2026-11-19T04:25:40Z",
+      "type": "ORDER_DELIVERED",
+      "title": "Delivered to customer",
+      "detail": {},
+      "channel": "COURIER",
+      "source": "courier_reported",
+      "actor": "courier-sim",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_7",
+      "order_id": "RS-1002",
+      "ts": "2026-11-18T09:49:42Z",
+      "type": "ORDER_RECEIVED",
+      "title": "Order received from Kesar & Co.",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "merchant",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_8",
+      "order_id": "RS-1002",
+      "ts": "2026-11-18T09:49:46Z",
+      "type": "ADDRESS_ANALYZED",
+      "title": "Address analyzed (VERIFIED)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "gemini-3.8-flash",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_9",
+      "order_id": "RS-1002",
+      "ts": "2026-11-18T09:49:50Z",
+      "type": "RISK_SCORED",
+      "title": "Risk scored 0.18 (LOW)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "bigquery-ml",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_10",
+      "order_id": "RS-1002",
+      "ts": "2026-11-18T09:49:54Z",
+      "type": "ROUTED",
+      "title": "Routed to DELIVERED",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_11",
+      "order_id": "RS-1002",
+      "ts": "2026-11-18T11:49:40Z",
+      "type": "ORDER_SHIPPED",
+      "title": "Shipped via AWB4000501002",
+      "detail": {},
+      "channel": "COURIER",
+      "source": "courier_reported",
+      "actor": "courier-sim",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_12",
+      "order_id": "RS-1002",
+      "ts": "2026-11-19T05:49:40Z",
+      "type": "ORDER_DELIVERED",
+      "title": "Delivered to customer",
+      "detail": {},
+      "channel": "COURIER",
+      "source": "courier_reported",
+      "actor": "courier-sim",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_13",
+      "order_id": "RS-1003",
+      "ts": "2026-11-18T11:13:42Z",
+      "type": "ORDER_RECEIVED",
+      "title": "Order received from Kesar & Co.",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "merchant",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_14",
+      "order_id": "RS-1003",
+      "ts": "2026-11-18T11:13:46Z",
+      "type": "ADDRESS_ANALYZED",
+      "title": "Address analyzed (VERIFIED)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "gemini-3.8-flash",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_15",
+      "order_id": "RS-1003",
+      "ts": "2026-11-18T11:13:50Z",
+      "type": "RISK_SCORED",
+      "title": "Risk scored 0.18 (LOW)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "bigquery-ml",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_16",
+      "order_id": "RS-1003",
+      "ts": "2026-11-18T11:13:54Z",
+      "type": "ROUTED",
+      "title": "Routed to DELIVERED",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_17",
+      "order_id": "RS-1003",
+      "ts": "2026-11-18T13:13:40Z",
+      "type": "ORDER_SHIPPED",
+      "title": "Shipped via AWB5600341003",
+      "detail": {},
+      "channel": "COURIER",
+      "source": "courier_reported",
+      "actor": "courier-sim",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_18",
+      "order_id": "RS-1003",
+      "ts": "2026-11-19T07:13:40Z",
+      "type": "ORDER_DELIVERED",
+      "title": "Delivered to customer",
+      "detail": {},
+      "channel": "COURIER",
+      "source": "courier_reported",
+      "actor": "courier-sim",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_19",
+      "order_id": "RS-1004",
+      "ts": "2026-11-18T12:37:42Z",
+      "type": "ORDER_RECEIVED",
+      "title": "Order received from Kesar & Co.",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "merchant",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_20",
+      "order_id": "RS-1004",
+      "ts": "2026-11-18T12:37:46Z",
+      "type": "ADDRESS_ANALYZED",
+      "title": "Address analyzed (VERIFIED)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "gemini-3.8-flash",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_21",
+      "order_id": "RS-1004",
+      "ts": "2026-11-18T12:37:50Z",
+      "type": "RISK_SCORED",
+      "title": "Risk scored 0.18 (LOW)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "bigquery-ml",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_22",
+      "order_id": "RS-1004",
+      "ts": "2026-11-18T12:37:54Z",
+      "type": "ROUTED",
+      "title": "Routed to DELIVERED",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_23",
+      "order_id": "RS-1004",
+      "ts": "2026-11-18T14:37:40Z",
+      "type": "ORDER_SHIPPED",
+      "title": "Shipped via AWB5000321004",
+      "detail": {},
+      "channel": "COURIER",
+      "source": "courier_reported",
+      "actor": "courier-sim",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_24",
+      "order_id": "RS-1004",
+      "ts": "2026-11-19T08:37:40Z",
+      "type": "ORDER_DELIVERED",
+      "title": "Delivered to customer",
+      "detail": {},
+      "channel": "COURIER",
+      "source": "courier_reported",
+      "actor": "courier-sim",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_25",
+      "order_id": "RS-1005",
+      "ts": "2026-11-18T14:01:42Z",
+      "type": "ORDER_RECEIVED",
+      "title": "Order received from Kesar & Co.",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "merchant",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_26",
+      "order_id": "RS-1005",
+      "ts": "2026-11-18T14:01:46Z",
+      "type": "ADDRESS_ANALYZED",
+      "title": "Address analyzed (VERIFIED)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "gemini-3.8-flash",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_27",
+      "order_id": "RS-1005",
+      "ts": "2026-11-18T14:01:50Z",
+      "type": "RISK_SCORED",
+      "title": "Risk scored 0.18 (LOW)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "bigquery-ml",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_28",
+      "order_id": "RS-1005",
+      "ts": "2026-11-18T14:01:54Z",
+      "type": "ROUTED",
+      "title": "Routed to SHIPPED",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_29",
+      "order_id": "RS-1005",
+      "ts": "2026-11-18T16:01:40Z",
+      "type": "ORDER_SHIPPED",
+      "title": "Shipped via AWB6820161005",
+      "detail": {},
+      "channel": "COURIER",
+      "source": "courier_reported",
+      "actor": "courier-sim",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_30",
+      "order_id": "RS-1006",
+      "ts": "2026-11-18T15:25:42Z",
+      "type": "ORDER_RECEIVED",
+      "title": "Order received from Kesar & Co.",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "merchant",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_31",
+      "order_id": "RS-1006",
+      "ts": "2026-11-18T15:25:46Z",
+      "type": "ADDRESS_ANALYZED",
+      "title": "Address analyzed (VERIFIED)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "gemini-3.8-flash",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_32",
+      "order_id": "RS-1006",
+      "ts": "2026-11-18T15:25:50Z",
+      "type": "RISK_SCORED",
+      "title": "Risk scored 0.18 (LOW)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "bigquery-ml",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_33",
+      "order_id": "RS-1006",
+      "ts": "2026-11-18T15:25:54Z",
+      "type": "ROUTED",
+      "title": "Routed to SHIPPED",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_34",
+      "order_id": "RS-1006",
+      "ts": "2026-11-18T17:25:40Z",
+      "type": "ORDER_SHIPPED",
+      "title": "Shipped via AWB1100241006",
+      "detail": {},
+      "channel": "COURIER",
+      "source": "courier_reported",
+      "actor": "courier-sim",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_35",
+      "order_id": "RS-1007",
+      "ts": "2026-11-18T16:49:42Z",
+      "type": "ORDER_RECEIVED",
+      "title": "Order received from Kesar & Co.",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "merchant",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_36",
+      "order_id": "RS-1007",
+      "ts": "2026-11-18T16:49:46Z",
+      "type": "ADDRESS_ANALYZED",
+      "title": "Address analyzed (VERIFIED)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "gemini-3.8-flash",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_37",
+      "order_id": "RS-1007",
+      "ts": "2026-11-18T16:49:50Z",
+      "type": "RISK_SCORED",
+      "title": "Risk scored 0.18 (LOW)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "bigquery-ml",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_38",
+      "order_id": "RS-1007",
+      "ts": "2026-11-18T16:49:54Z",
+      "type": "ROUTED",
+      "title": "Routed to SHIPPED",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_39",
+      "order_id": "RS-1007",
+      "ts": "2026-11-18T18:49:40Z",
+      "type": "ORDER_SHIPPED",
+      "title": "Shipped via AWB4110141007",
+      "detail": {},
+      "channel": "COURIER",
+      "source": "courier_reported",
+      "actor": "courier-sim",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_40",
+      "order_id": "RS-1008",
+      "ts": "2026-11-18T18:13:42Z",
+      "type": "ORDER_RECEIVED",
+      "title": "Order received from Kesar & Co.",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "merchant",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_41",
+      "order_id": "RS-1008",
+      "ts": "2026-11-18T18:13:46Z",
+      "type": "ADDRESS_ANALYZED",
+      "title": "Address analyzed (VERIFIED)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "gemini-3.8-flash",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_42",
+      "order_id": "RS-1008",
+      "ts": "2026-11-18T18:13:50Z",
+      "type": "RISK_SCORED",
+      "title": "Risk scored 0.18 (LOW)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "bigquery-ml",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_43",
+      "order_id": "RS-1008",
+      "ts": "2026-11-18T18:13:54Z",
+      "type": "ROUTED",
+      "title": "Routed to READY_TO_SHIP",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_44",
+      "order_id": "RS-1009",
+      "ts": "2026-11-18T19:37:42Z",
+      "type": "ORDER_RECEIVED",
+      "title": "Order received from Kesar & Co.",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "merchant",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_45",
+      "order_id": "RS-1009",
+      "ts": "2026-11-18T19:37:46Z",
+      "type": "ADDRESS_ANALYZED",
+      "title": "Address analyzed (VERIFIED)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "gemini-3.8-flash",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_46",
+      "order_id": "RS-1009",
+      "ts": "2026-11-18T19:37:50Z",
+      "type": "RISK_SCORED",
+      "title": "Risk scored 0.18 (LOW)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "bigquery-ml",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_47",
+      "order_id": "RS-1009",
+      "ts": "2026-11-18T19:37:54Z",
+      "type": "ROUTED",
+      "title": "Routed to READY_TO_SHIP",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_48",
+      "order_id": "RS-1010",
+      "ts": "2026-11-18T21:01:42Z",
+      "type": "ORDER_RECEIVED",
+      "title": "Order received from Kesar & Co.",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "merchant",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_49",
+      "order_id": "RS-1010",
+      "ts": "2026-11-18T21:01:46Z",
+      "type": "ADDRESS_ANALYZED",
+      "title": "Address analyzed (VERIFIED)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "gemini-3.8-flash",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_50",
+      "order_id": "RS-1010",
+      "ts": "2026-11-18T21:01:50Z",
+      "type": "RISK_SCORED",
+      "title": "Risk scored 0.18 (LOW)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "bigquery-ml",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_51",
+      "order_id": "RS-1010",
+      "ts": "2026-11-18T21:01:54Z",
+      "type": "ROUTED",
+      "title": "Routed to READY_TO_SHIP",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_52",
+      "order_id": "RS-1011",
+      "ts": "2026-11-18T22:25:42Z",
+      "type": "ORDER_RECEIVED",
+      "title": "Order received from Kesar & Co.",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "merchant",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_53",
+      "order_id": "RS-1011",
+      "ts": "2026-11-18T22:25:46Z",
+      "type": "ADDRESS_ANALYZED",
+      "title": "Address analyzed (NEEDS_REVIEW)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "gemini-3.8-flash",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_54",
+      "order_id": "RS-1011",
+      "ts": "2026-11-18T22:25:50Z",
+      "type": "RISK_SCORED",
+      "title": "Risk scored 0.45 (MEDIUM)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "bigquery-ml",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_55",
+      "order_id": "RS-1011",
+      "ts": "2026-11-18T22:25:54Z",
+      "type": "ROUTED",
+      "title": "Routed to AWAITING_CONFIRMATION",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_56",
+      "order_id": "RS-1011",
+      "ts": "2026-11-18T22:26:40Z",
+      "type": "WHATSAPP_SENT",
+      "title": "WhatsApp confirmation sent",
+      "detail": {},
+      "channel": "WHATSAPP_SIM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_57",
+      "order_id": "RS-1012",
+      "ts": "2026-11-18T23:49:42Z",
+      "type": "ORDER_RECEIVED",
+      "title": "Order received from Kesar & Co.",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "merchant",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_58",
+      "order_id": "RS-1012",
+      "ts": "2026-11-18T23:49:46Z",
+      "type": "ADDRESS_ANALYZED",
+      "title": "Address analyzed (VERIFIED)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "gemini-3.8-flash",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_59",
+      "order_id": "RS-1012",
+      "ts": "2026-11-18T23:49:50Z",
+      "type": "RISK_SCORED",
+      "title": "Risk scored 0.45 (MEDIUM)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "bigquery-ml",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_60",
+      "order_id": "RS-1012",
+      "ts": "2026-11-18T23:49:54Z",
+      "type": "ROUTED",
+      "title": "Routed to AWAITING_CONFIRMATION",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_61",
+      "order_id": "RS-1012",
+      "ts": "2026-11-18T23:50:40Z",
+      "type": "WHATSAPP_SENT",
+      "title": "WhatsApp confirmation sent",
+      "detail": {},
+      "channel": "WHATSAPP_SIM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_62",
+      "order_id": "RS-1013",
+      "ts": "2026-11-19T01:13:42Z",
+      "type": "ORDER_RECEIVED",
+      "title": "Order received from Kesar & Co.",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "merchant",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_63",
+      "order_id": "RS-1013",
+      "ts": "2026-11-19T01:13:46Z",
+      "type": "ADDRESS_ANALYZED",
+      "title": "Address analyzed (NEEDS_REVIEW)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "gemini-3.8-flash",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_64",
+      "order_id": "RS-1013",
+      "ts": "2026-11-19T01:13:50Z",
+      "type": "RISK_SCORED",
+      "title": "Risk scored 0.45 (MEDIUM)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "bigquery-ml",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_65",
+      "order_id": "RS-1013",
+      "ts": "2026-11-19T01:13:54Z",
+      "type": "ROUTED",
+      "title": "Routed to AWAITING_CONFIRMATION",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_66",
+      "order_id": "RS-1013",
+      "ts": "2026-11-19T01:14:40Z",
+      "type": "WHATSAPP_SENT",
+      "title": "WhatsApp confirmation sent",
+      "detail": {},
+      "channel": "WHATSAPP_SIM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_67",
+      "order_id": "RS-1014",
+      "ts": "2026-11-19T02:37:42Z",
+      "type": "ORDER_RECEIVED",
+      "title": "Order received from Kesar & Co.",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "merchant",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_68",
+      "order_id": "RS-1014",
+      "ts": "2026-11-19T02:37:46Z",
+      "type": "ADDRESS_ANALYZED",
+      "title": "Address analyzed (VERIFIED)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "gemini-3.8-flash",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_69",
+      "order_id": "RS-1014",
+      "ts": "2026-11-19T02:37:50Z",
+      "type": "RISK_SCORED",
+      "title": "Risk scored 0.45 (MEDIUM)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "bigquery-ml",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_70",
+      "order_id": "RS-1014",
+      "ts": "2026-11-19T02:37:54Z",
+      "type": "ROUTED",
+      "title": "Routed to AWAITING_CONFIRMATION",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_71",
+      "order_id": "RS-1014",
+      "ts": "2026-11-19T02:38:40Z",
+      "type": "WHATSAPP_SENT",
+      "title": "WhatsApp confirmation sent",
+      "detail": {},
+      "channel": "WHATSAPP_SIM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_72",
+      "order_id": "RS-1015",
+      "ts": "2026-11-19T04:01:42Z",
+      "type": "ORDER_RECEIVED",
+      "title": "Order received from Kesar & Co.",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "merchant",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_73",
+      "order_id": "RS-1015",
+      "ts": "2026-11-19T04:01:46Z",
+      "type": "ADDRESS_ANALYZED",
+      "title": "Address analyzed (NEEDS_REVIEW)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "gemini-3.8-flash",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_74",
+      "order_id": "RS-1015",
+      "ts": "2026-11-19T04:01:50Z",
+      "type": "RISK_SCORED",
+      "title": "Risk scored 0.45 (MEDIUM)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "bigquery-ml",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_75",
+      "order_id": "RS-1015",
+      "ts": "2026-11-19T04:01:54Z",
+      "type": "ROUTED",
+      "title": "Routed to AWAITING_CONFIRMATION",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_76",
+      "order_id": "RS-1015",
+      "ts": "2026-11-19T04:02:40Z",
+      "type": "WHATSAPP_SENT",
+      "title": "WhatsApp confirmation sent",
+      "detail": {},
+      "channel": "WHATSAPP_SIM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_77",
+      "order_id": "RS-1016",
+      "ts": "2026-11-19T05:25:42Z",
+      "type": "ORDER_RECEIVED",
+      "title": "Order received from Kesar & Co.",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "merchant",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_78",
+      "order_id": "RS-1016",
+      "ts": "2026-11-19T05:25:46Z",
+      "type": "ADDRESS_ANALYZED",
+      "title": "Address analyzed (VERIFIED)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "gemini-3.8-flash",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_79",
+      "order_id": "RS-1016",
+      "ts": "2026-11-19T05:25:50Z",
+      "type": "RISK_SCORED",
+      "title": "Risk scored 0.45 (MEDIUM)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "bigquery-ml",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_80",
+      "order_id": "RS-1016",
+      "ts": "2026-11-19T05:25:54Z",
+      "type": "ROUTED",
+      "title": "Routed to AWAITING_CONFIRMATION",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_81",
+      "order_id": "RS-1016",
+      "ts": "2026-11-19T05:26:40Z",
+      "type": "WHATSAPP_SENT",
+      "title": "WhatsApp confirmation sent",
+      "detail": {},
+      "channel": "WHATSAPP_SIM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_82",
+      "order_id": "RS-1017",
+      "ts": "2026-11-19T06:49:42Z",
+      "type": "ORDER_RECEIVED",
+      "title": "Order received from Kesar & Co.",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "merchant",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_83",
+      "order_id": "RS-1017",
+      "ts": "2026-11-19T06:49:46Z",
+      "type": "ADDRESS_ANALYZED",
+      "title": "Address analyzed (NEEDS_REVIEW)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "gemini-3.8-flash",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_84",
+      "order_id": "RS-1017",
+      "ts": "2026-11-19T06:49:50Z",
+      "type": "RISK_SCORED",
+      "title": "Risk scored 0.45 (MEDIUM)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "bigquery-ml",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_85",
+      "order_id": "RS-1017",
+      "ts": "2026-11-19T06:49:54Z",
+      "type": "ROUTED",
+      "title": "Routed to AWAITING_CONFIRMATION",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_86",
+      "order_id": "RS-1017",
+      "ts": "2026-11-19T06:50:40Z",
+      "type": "WHATSAPP_SENT",
+      "title": "WhatsApp confirmation sent",
+      "detail": {},
+      "channel": "WHATSAPP_SIM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_87",
+      "order_id": "RS-1018",
+      "ts": "2026-11-19T08:13:42Z",
+      "type": "ORDER_RECEIVED",
+      "title": "Order received from Kesar & Co.",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "merchant",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_88",
+      "order_id": "RS-1018",
+      "ts": "2026-11-19T08:13:46Z",
+      "type": "ADDRESS_ANALYZED",
+      "title": "Address analyzed (VERIFIED)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "gemini-3.8-flash",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_89",
+      "order_id": "RS-1018",
+      "ts": "2026-11-19T08:13:50Z",
+      "type": "RISK_SCORED",
+      "title": "Risk scored 0.45 (MEDIUM)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "bigquery-ml",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_90",
+      "order_id": "RS-1018",
+      "ts": "2026-11-19T08:13:54Z",
+      "type": "ROUTED",
+      "title": "Routed to AWAITING_CONFIRMATION",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_91",
+      "order_id": "RS-1018",
+      "ts": "2026-11-19T08:14:40Z",
+      "type": "WHATSAPP_SENT",
+      "title": "WhatsApp confirmation sent",
+      "detail": {},
+      "channel": "WHATSAPP_SIM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_92",
+      "order_id": "RS-1019",
+      "ts": "2026-11-19T09:37:42Z",
+      "type": "ORDER_RECEIVED",
+      "title": "Order received from Kesar & Co.",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "merchant",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_93",
+      "order_id": "RS-1019",
+      "ts": "2026-11-19T09:37:46Z",
+      "type": "ADDRESS_ANALYZED",
+      "title": "Address analyzed (INCOMPLETE)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "gemini-3.8-flash",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_94",
+      "order_id": "RS-1019",
+      "ts": "2026-11-19T09:37:50Z",
+      "type": "RISK_SCORED",
+      "title": "Risk scored 0.71 (HIGH)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "bigquery-ml",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_95",
+      "order_id": "RS-1019",
+      "ts": "2026-11-19T09:37:54Z",
+      "type": "ROUTED",
+      "title": "Routed to AWAITING_CALL",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_96",
+      "order_id": "RS-1020",
+      "ts": "2026-11-19T11:01:42Z",
+      "type": "ORDER_RECEIVED",
+      "title": "Order received from Kesar & Co.",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "merchant",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_97",
+      "order_id": "RS-1020",
+      "ts": "2026-11-19T11:01:46Z",
+      "type": "ADDRESS_ANALYZED",
+      "title": "Address analyzed (INCOMPLETE)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "gemini-3.8-flash",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_98",
+      "order_id": "RS-1020",
+      "ts": "2026-11-19T11:01:50Z",
+      "type": "RISK_SCORED",
+      "title": "Risk scored 0.71 (HIGH)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "bigquery-ml",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_99",
+      "order_id": "RS-1020",
+      "ts": "2026-11-19T11:01:54Z",
+      "type": "ROUTED",
+      "title": "Routed to AWAITING_CALL",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_100",
+      "order_id": "RS-1021",
+      "ts": "2026-11-19T12:25:42Z",
+      "type": "ORDER_RECEIVED",
+      "title": "Order received from Kesar & Co.",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "merchant",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_101",
+      "order_id": "RS-1021",
+      "ts": "2026-11-19T12:25:46Z",
+      "type": "ADDRESS_ANALYZED",
+      "title": "Address analyzed (INCOMPLETE)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "gemini-3.8-flash",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_102",
+      "order_id": "RS-1021",
+      "ts": "2026-11-19T12:25:50Z",
+      "type": "RISK_SCORED",
+      "title": "Risk scored 0.71 (HIGH)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "bigquery-ml",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_103",
+      "order_id": "RS-1021",
+      "ts": "2026-11-19T12:25:54Z",
+      "type": "ROUTED",
+      "title": "Routed to AWAITING_CALL",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_104",
+      "order_id": "RS-1022",
+      "ts": "2026-11-19T13:49:42Z",
+      "type": "ORDER_RECEIVED",
+      "title": "Order received from Kesar & Co.",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "merchant",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_105",
+      "order_id": "RS-1022",
+      "ts": "2026-11-19T13:49:46Z",
+      "type": "ADDRESS_ANALYZED",
+      "title": "Address analyzed (INCOMPLETE)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "gemini-3.8-flash",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_106",
+      "order_id": "RS-1022",
+      "ts": "2026-11-19T13:49:50Z",
+      "type": "RISK_SCORED",
+      "title": "Risk scored 0.71 (HIGH)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "bigquery-ml",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_107",
+      "order_id": "RS-1022",
+      "ts": "2026-11-19T13:49:54Z",
+      "type": "ROUTED",
+      "title": "Routed to AWAITING_CALL",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_108",
+      "order_id": "RS-1023",
+      "ts": "2026-11-19T15:13:42Z",
+      "type": "ORDER_RECEIVED",
+      "title": "Order received from Kesar & Co.",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "merchant",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_109",
+      "order_id": "RS-1023",
+      "ts": "2026-11-19T15:13:46Z",
+      "type": "ADDRESS_ANALYZED",
+      "title": "Address analyzed (VERIFIED)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "gemini-3.8-flash",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_110",
+      "order_id": "RS-1023",
+      "ts": "2026-11-19T15:13:50Z",
+      "type": "RISK_SCORED",
+      "title": "Risk scored 0.90 (VERY_HIGH)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "bigquery-ml",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_111",
+      "order_id": "RS-1023",
+      "ts": "2026-11-19T15:13:54Z",
+      "type": "ROUTED",
+      "title": "Routed to HELD_FOR_REVIEW",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_112",
+      "order_id": "RS-1024",
+      "ts": "2026-11-19T16:37:42Z",
+      "type": "ORDER_RECEIVED",
+      "title": "Order received from Kesar & Co.",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "merchant",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_113",
+      "order_id": "RS-1024",
+      "ts": "2026-11-19T16:37:46Z",
+      "type": "ADDRESS_ANALYZED",
+      "title": "Address analyzed (VERIFIED)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "gemini-3.8-flash",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_114",
+      "order_id": "RS-1024",
+      "ts": "2026-11-19T16:37:50Z",
+      "type": "RISK_SCORED",
+      "title": "Risk scored 0.90 (VERY_HIGH)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "bigquery-ml",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_115",
+      "order_id": "RS-1024",
+      "ts": "2026-11-19T16:37:54Z",
+      "type": "ROUTED",
+      "title": "Routed to HELD_FOR_REVIEW",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_116",
+      "order_id": "RS-1025",
+      "ts": "2026-11-19T18:01:42Z",
+      "type": "ORDER_RECEIVED",
+      "title": "Order received from Kesar & Co.",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "merchant",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_117",
+      "order_id": "RS-1025",
+      "ts": "2026-11-19T18:01:46Z",
+      "type": "ADDRESS_ANALYZED",
+      "title": "Address analyzed (VERIFIED)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "gemini-3.8-flash",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_118",
+      "order_id": "RS-1025",
+      "ts": "2026-11-19T18:01:50Z",
+      "type": "RISK_SCORED",
+      "title": "Risk scored 0.45 (MEDIUM)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "bigquery-ml",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_119",
+      "order_id": "RS-1025",
+      "ts": "2026-11-19T18:01:54Z",
+      "type": "ROUTED",
+      "title": "Routed to NDR",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_120",
+      "order_id": "RS-1025",
+      "ts": "2026-11-19T20:01:40Z",
+      "type": "ORDER_SHIPPED",
+      "title": "Shipped via AWB2260101025",
+      "detail": {},
+      "channel": "COURIER",
+      "source": "courier_reported",
+      "actor": "courier-sim",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_121",
+      "order_id": "RS-1025",
+      "ts": "2026-11-20T12:01:40Z",
+      "type": "NDR_REPORTED",
+      "title": "Courier reported NDR (Attempt 1)",
+      "detail": {},
+      "channel": "COURIER",
+      "source": "courier_reported",
+      "actor": "courier-sim",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_122",
+      "order_id": "RS-1026",
+      "ts": "2026-11-19T19:25:42Z",
+      "type": "ORDER_RECEIVED",
+      "title": "Order received from Kesar & Co.",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "merchant",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_123",
+      "order_id": "RS-1026",
+      "ts": "2026-11-19T19:25:46Z",
+      "type": "ADDRESS_ANALYZED",
+      "title": "Address analyzed (VERIFIED)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "gemini-3.8-flash",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_124",
+      "order_id": "RS-1026",
+      "ts": "2026-11-19T19:25:50Z",
+      "type": "RISK_SCORED",
+      "title": "Risk scored 0.45 (MEDIUM)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "bigquery-ml",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_125",
+      "order_id": "RS-1026",
+      "ts": "2026-11-19T19:25:54Z",
+      "type": "ROUTED",
+      "title": "Routed to NDR",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_126",
+      "order_id": "RS-1026",
+      "ts": "2026-11-19T21:25:40Z",
+      "type": "ORDER_SHIPPED",
+      "title": "Shipped via AWB4520011026",
+      "detail": {},
+      "channel": "COURIER",
+      "source": "courier_reported",
+      "actor": "courier-sim",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_127",
+      "order_id": "RS-1026",
+      "ts": "2026-11-20T13:25:40Z",
+      "type": "NDR_REPORTED",
+      "title": "Courier reported NDR (Attempt 1)",
+      "detail": {},
+      "channel": "COURIER",
+      "source": "courier_reported",
+      "actor": "courier-sim",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_128",
+      "order_id": "RS-1027",
+      "ts": "2026-11-19T20:49:42Z",
+      "type": "ORDER_RECEIVED",
+      "title": "Order received from Kesar & Co.",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "merchant",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_129",
+      "order_id": "RS-1027",
+      "ts": "2026-11-19T20:49:46Z",
+      "type": "ADDRESS_ANALYZED",
+      "title": "Address analyzed (VERIFIED)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "gemini-3.8-flash",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_130",
+      "order_id": "RS-1027",
+      "ts": "2026-11-19T20:49:50Z",
+      "type": "RISK_SCORED",
+      "title": "Risk scored 0.45 (MEDIUM)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "bigquery-ml",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_131",
+      "order_id": "RS-1027",
+      "ts": "2026-11-19T20:49:54Z",
+      "type": "ROUTED",
+      "title": "Routed to NDR",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_132",
+      "order_id": "RS-1027",
+      "ts": "2026-11-19T22:49:40Z",
+      "type": "ORDER_SHIPPED",
+      "title": "Shipped via AWB1100591027",
+      "detail": {},
+      "channel": "COURIER",
+      "source": "courier_reported",
+      "actor": "courier-sim",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_133",
+      "order_id": "RS-1027",
+      "ts": "2026-11-20T14:49:40Z",
+      "type": "NDR_REPORTED",
+      "title": "Courier reported NDR (Attempt 1)",
+      "detail": {},
+      "channel": "COURIER",
+      "source": "courier_reported",
+      "actor": "courier-sim",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_134",
+      "order_id": "RS-1028",
+      "ts": "2026-11-19T22:13:42Z",
+      "type": "ORDER_RECEIVED",
+      "title": "Order received from Kesar & Co.",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "merchant",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_135",
+      "order_id": "RS-1028",
+      "ts": "2026-11-19T22:13:46Z",
+      "type": "ADDRESS_ANALYZED",
+      "title": "Address analyzed (VERIFIED)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "gemini-3.8-flash",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_136",
+      "order_id": "RS-1028",
+      "ts": "2026-11-19T22:13:50Z",
+      "type": "RISK_SCORED",
+      "title": "Risk scored 0.71 (HIGH)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "bigquery-ml",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_137",
+      "order_id": "RS-1028",
+      "ts": "2026-11-19T22:13:54Z",
+      "type": "ROUTED",
+      "title": "Routed to RTO_INITIATED",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_138",
+      "order_id": "RS-1028",
+      "ts": "2026-11-20T00:13:40Z",
+      "type": "ORDER_SHIPPED",
+      "title": "Shipped via AWB8340011028",
+      "detail": {},
+      "channel": "COURIER",
+      "source": "courier_reported",
+      "actor": "courier-sim",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_139",
+      "order_id": "RS-1028",
+      "ts": "2026-11-20T18:13:40Z",
+      "type": "RTO_INITIATED",
+      "title": "RTO initiated after 2 failed attempts",
+      "detail": {},
+      "channel": "COURIER",
+      "source": "courier_reported",
+      "actor": "courier-sim",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_140",
+      "order_id": "RS-1029",
+      "ts": "2026-11-19T23:37:42Z",
+      "type": "ORDER_RECEIVED",
+      "title": "Order received from Kesar & Co.",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "merchant",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_141",
+      "order_id": "RS-1029",
+      "ts": "2026-11-19T23:37:46Z",
+      "type": "ADDRESS_ANALYZED",
+      "title": "Address analyzed (VERIFIED)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "gemini-3.8-flash",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_142",
+      "order_id": "RS-1029",
+      "ts": "2026-11-19T23:37:50Z",
+      "type": "RISK_SCORED",
+      "title": "Risk scored 0.71 (HIGH)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "bigquery-ml",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_143",
+      "order_id": "RS-1029",
+      "ts": "2026-11-19T23:37:54Z",
+      "type": "ROUTED",
+      "title": "Routed to RTO_INITIATED",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_144",
+      "order_id": "RS-1029",
+      "ts": "2026-11-20T01:37:40Z",
+      "type": "ORDER_SHIPPED",
+      "title": "Shipped via AWB8000011029",
+      "detail": {},
+      "channel": "COURIER",
+      "source": "courier_reported",
+      "actor": "courier-sim",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_145",
+      "order_id": "RS-1029",
+      "ts": "2026-11-20T19:37:40Z",
+      "type": "RTO_INITIATED",
+      "title": "RTO initiated after 2 failed attempts",
+      "detail": {},
+      "channel": "COURIER",
+      "source": "courier_reported",
+      "actor": "courier-sim",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_146",
+      "order_id": "RS-1030",
+      "ts": "2026-11-20T01:01:42Z",
+      "type": "ORDER_RECEIVED",
+      "title": "Order received from Kesar & Co.",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "merchant",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_147",
+      "order_id": "RS-1030",
+      "ts": "2026-11-20T01:01:46Z",
+      "type": "ADDRESS_ANALYZED",
+      "title": "Address analyzed (VERIFIED)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "gemini-3.8-flash",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_148",
+      "order_id": "RS-1030",
+      "ts": "2026-11-20T01:01:50Z",
+      "type": "RISK_SCORED",
+      "title": "Risk scored 0.71 (HIGH)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "bigquery-ml",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_149",
+      "order_id": "RS-1030",
+      "ts": "2026-11-20T01:01:54Z",
+      "type": "ROUTED",
+      "title": "Routed to CANCELLED",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_150",
+      "order_id": "RS-1030",
+      "ts": "2026-11-20T01:16:40Z",
+      "type": "INTENT_DECLINED",
+      "title": "Customer declined order",
+      "detail": {},
+      "channel": "WHATSAPP_SIM",
+      "source": "customer_reported",
+      "actor": "customer",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_151",
+      "order_id": "RS-1042",
+      "ts": "2026-11-20T05:25:42Z",
+      "type": "ORDER_RECEIVED",
+      "title": "Order received from Kesar & Co.",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "merchant",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_152",
+      "order_id": "RS-1042",
+      "ts": "2026-11-20T05:25:46Z",
+      "type": "ADDRESS_ANALYZED",
+      "title": "Address analyzed (NEEDS_REVIEW)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "gemini-3.8-flash",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_153",
+      "order_id": "RS-1042",
+      "ts": "2026-11-20T05:25:50Z",
+      "type": "RISK_SCORED",
+      "title": "Risk scored 0.72 (HIGH)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "bigquery-ml",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_154",
+      "order_id": "RS-1042",
+      "ts": "2026-11-20T05:25:54Z",
+      "type": "ROUTED",
+      "title": "Routed to AWAITING_CALL",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_155",
+      "order_id": "RS-1077",
+      "ts": "2026-11-19T19:25:42Z",
+      "type": "ORDER_RECEIVED",
+      "title": "Order received from Kesar & Co.",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "merchant",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_156",
+      "order_id": "RS-1077",
+      "ts": "2026-11-19T19:25:46Z",
+      "type": "ADDRESS_ANALYZED",
+      "title": "Address analyzed (VERIFIED)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "gemini-3.8-flash",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_157",
+      "order_id": "RS-1077",
+      "ts": "2026-11-19T19:25:50Z",
+      "type": "RISK_SCORED",
+      "title": "Risk scored 0.41 (MEDIUM)",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "model_inferred",
+      "actor": "bigquery-ml",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_158",
+      "order_id": "RS-1077",
+      "ts": "2026-11-19T19:25:54Z",
+      "type": "ROUTED",
+      "title": "Routed to AWAITING_CONFIRMATION",
+      "detail": {},
+      "channel": "SYSTEM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_159",
+      "order_id": "RS-1077",
+      "ts": "2026-11-19T19:26:40Z",
+      "type": "WHATSAPP_SENT",
+      "title": "WhatsApp confirmation sent",
+      "detail": {},
+      "channel": "WHATSAPP_SIM",
+      "source": "system_observed",
+      "actor": "policy-engine",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_160",
+      "order_id": "RS-1077",
+      "ts": "2026-11-19T19:33:40Z",
+      "type": "INTENT_CONFIRMED",
+      "title": "Customer confirmed COD order",
+      "detail": {},
+      "channel": "WHATSAPP_SIM",
+      "source": "customer_reported",
+      "actor": "customer",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_161",
+      "order_id": "RS-1077",
+      "ts": "2026-11-19T23:25:40Z",
+      "type": "ORDER_SHIPPED",
+      "title": "Shipped via AWB4520017701",
+      "detail": {},
+      "channel": "COURIER",
+      "source": "courier_reported",
+      "actor": "courier-sim",
+      "simulated": true
+    },
+    {
+      "event_id": "ev_seed_162",
+      "order_id": "RS-1077",
+      "ts": "2026-11-20T05:25:40Z",
+      "type": "OUT_FOR_DELIVERY",
+      "title": "Out for delivery",
+      "detail": {},
+      "channel": "COURIER",
+      "source": "courier_reported",
+      "actor": "courier-sim",
+      "simulated": true
+    }
+  ]
+}

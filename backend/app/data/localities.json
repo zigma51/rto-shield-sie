@@ -1,0 +1,298 @@
+{
+ "_note": "Synthetic demo catalogue (not India Post data). Replace with the official pincode/locality directory in production.",
+ "localities": [
+  {
+   "pincode": "411038",
+   "locality": "Kothrud",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "aliases": [
+    "kothrud",
+    "kothrood",
+    "कोथरूड",
+    "kothrud depot",
+    "karve road"
+   ]
+  },
+  {
+   "pincode": "411014",
+   "locality": "Viman Nagar",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "aliases": [
+    "viman nagar",
+    "vimannagar",
+    "विमान नगर",
+    "symbiosis viman nagar",
+    "kharadi bypass"
+   ]
+  },
+  {
+   "pincode": "411045",
+   "locality": "Baner",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "aliases": [
+    "baner",
+    "बाणेर",
+    "baner road",
+    "balewadi high street"
+   ]
+  },
+  {
+   "pincode": "411057",
+   "locality": "Hinjewadi",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "aliases": [
+    "hinjewadi",
+    "hinjawadi",
+    "हिंजवडी",
+    "rajiv gandhi infotech park",
+    "phase 1 hinjewadi"
+   ]
+  },
+  {
+   "pincode": "411007",
+   "locality": "Aundh",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "aliases": [
+    "aundh",
+    "औंध",
+    "aundh road",
+    "ito chowk aundh"
+   ]
+  },
+  {
+   "pincode": "411028",
+   "locality": "Hadapsar",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "aliases": [
+    "hadapsar",
+    "हडपसर",
+    "magarpatta road",
+    "gadital"
+   ]
+  },
+  {
+   "pincode": "400050",
+   "locality": "Bandra West",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "aliases": [
+    "bandra west",
+    "bandra",
+    "बांद्रा",
+    "linking road",
+    "hill road bandra"
+   ]
+  },
+  {
+   "pincode": "400053",
+   "locality": "Andheri West",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "aliases": [
+    "andheri west",
+    "andheri",
+    "अंधेरी",
+    "lokhandwala",
+    "versova",
+    "dn nagar"
+   ]
+  },
+  {
+   "pincode": "400076",
+   "locality": "Powai",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "aliases": [
+    "powai",
+    "पवई",
+    "hiranandani powai",
+    "iit bombay powai"
+   ]
+  },
+  {
+   "pincode": "400028",
+   "locality": "Dadar West",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "aliases": [
+    "dadar west",
+    "dadar",
+    "दादर",
+    "shivaji park",
+    "dadar tt"
+   ]
+  },
+  {
+   "pincode": "400097",
+   "locality": "Malad East",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "aliases": [
+    "malad east",
+    "malad",
+    "मालाड",
+    "kurar village",
+    "pathanwadi"
+   ]
+  },
+  {
+   "pincode": "400101",
+   "locality": "Kandivali East",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "aliases": [
+    "kandivali east",
+    "kandivali",
+    "कांदिवली",
+    "thakur village",
+    "samta nagar"
+   ]
+  },
+  {
+   "pincode": "110024",
+   "locality": "Lajpat Nagar",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "aliases": [
+    "lajpat nagar",
+    "lajpat",
+    "लाजपत नगर",
+    "defence colony adjacent",
+    "central market lajpat"
+   ]
+  },
+  {
+   "pincode": "110016",
+   "locality": "Hauz Khas",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "aliases": [
+    "hauz khas",
+    "hauz khaas",
+    "हौज़ ख़ास",
+    "hkv",
+    "green park adjacent"
+   ]
+  },
+  {
+   "pincode": "110019",
+   "locality": "Kalkaji",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "aliases": [
+    "kalkaji",
+    "kalka ji",
+    "कालकाजी",
+    "nehru place adjacent",
+    "govindpuri"
+   ]
+  },
+  {
+   "pincode": "110048",
+   "locality": "Greater Kailash",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "aliases": [
+    "greater kailash",
+    "gk",
+    "ग्रेटर कैलाश",
+    "gk 1",
+    "gk 2"
+   ]
+  },
+  {
+   "pincode": "110085",
+   "locality": "Rohini",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "aliases": [
+    "rohini",
+    "रोहिणी",
+    "rohini sector",
+    "prashant vihar"
+   ]
+  },
+  {
+   "pincode": "560034",
+   "locality": "Koramangala",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "aliases": [
+    "koramangala",
+    "कोरमंगला",
+    "forum mall koramangala",
+    "st johns road"
+   ]
+  },
+  {
+   "pincode": "560038",
+   "locality": "Indiranagar",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "aliases": [
+    "indiranagar",
+    "indira nagar",
+    "इंदिरानगर",
+    "100 feet road",
+    "cmh road"
+   ]
+  },
+  {
+   "pincode": "560066",
+   "locality": "Whitefield",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "aliases": [
+    "whitefield",
+    "वाइटफील्ड",
+    "itpl",
+    "varthur road"
+   ]
+  },
+  {
+   "pincode": "560102",
+   "locality": "HSR Layout",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "aliases": [
+    "hsr layout",
+    "hsr",
+    "एचएसआर",
+    "sector 2 hsr",
+    "27th main"
+   ]
+  },
+  {
+   "pincode": "560076",
+   "locality": "BTM Layout",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "aliases": [
+    "btm layout",
+    "btm",
+    "बीटीएम",
+    "btm 2nd stage",
+    "silk board"
+   ]
+  },
+  {
+   "pincode": "560078",
+   "locality": "JP Nagar",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "aliases": [
+    "jp nagar",
+    "j p nagar",
+    "जेपी नगर",
+    "jayaprakash nagar",
+    "brigade millennium"
+   ]
+  }
+ ]
+}
