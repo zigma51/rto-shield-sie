@@ -14,6 +14,7 @@ from app.repo import get_repo
 from app.routers import (
     address,
     demo,
+    desk,
     messages,
     metrics,
     orders,
@@ -60,6 +61,7 @@ app.include_router(pay.router)
 app.include_router(address.router)
 app.include_router(voice.router)
 app.include_router(sie.router)
+app.include_router(desk.router)
 app.include_router(messages.router)
 
 _dist = Path(__file__).resolve().parents[2] / "frontend" / "dist"

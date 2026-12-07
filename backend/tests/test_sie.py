@@ -66,3 +66,16 @@ def test_guard_holds_unapproved_money_and_allows_when_approved():
 
 def test_guard_blocks_unsafe_model_verdict():
     assert outbound_guard.check_outbound("you idiot").decision == "BLOCK"
+
+
+def test_desk_holds_high_value_cod_to_risky_pincode_and_asks_when_unclear(monkeypatch):
+    from app.services import desk
+    monkeypatch.setattr(locality, "match_locality", lambda t, c=None: locality.LocalityMatch(
+        status="MATCHED", query=t, confidence=0.99, sie_models=["a", "b", "c"],
+        best=locality.Candidate(locality="Rohini", city="New Delhi", pincode="110085", confidence=0.99)))
+    r = desk.process_inbound("text", text="mera ghar rohini mein hai", order_value_inr=4800)
+    assert r.decision == "HOLD_COD_OFFER_PREPAID" and r.requires_human_approval and r.language == "hinglish"
+    monkeypatch.setattr(locality, "match_locality", lambda t, c=None: locality.LocalityMatch(
+        status="NO_MATCH", query=t, sie_models=["a", "b", "c"]))
+    r = desk.process_inbound("text", text="near banyan tree", order_value_inr=500)
+    assert r.decision == "ASK_CUSTOMER" and r.language == "en"
