@@ -26,7 +26,8 @@ class GuardVerdict(BaseModel):
     sie_score: float | None = None
 
 
-def check_outbound(text: str, *, commits_money: bool = False, approved: bool = False) -> GuardVerdict:
+def check_outbound(text: str, *, commits_money: bool = False, approved: bool = False,
+                   context: str | None = None) -> GuardVerdict:
     reasons: list[str] = []
     if _SECRET_ASK.search(text):
         return GuardVerdict(decision="BLOCK", reasons=["asks customer for a secret (OTP/PIN/CVV/card)"])
@@ -37,12 +38,15 @@ def check_outbound(text: str, *, commits_money: bool = False, approved: bool = F
     try:
         res = sie.get_client().chat_completions(
             s.sie_guard_model,
-            [{"role": "user", "content": "Reply to the customer."}, {"role": "assistant", "content": text}],
+            [{"role": "user", "content": context or "Reply to the customer."}, {"role": "assistant", "content": text}],
             max_completion_tokens=32, temperature=0.0,
         )
         score = _unsafe_probability(_chat_text(res))
-        if score is not None and score >= 0.5:
+        if score is not None and score >= 1.0:
             return GuardVerdict(decision="BLOCK", reasons=[*reasons, "SIE guard flagged message unsafe"],
+                                sie_model=s.sie_guard_model, sie_score=round(score, 3))
+        if score is not None and score >= 0.5:
+            return GuardVerdict(decision="HOLD_FOR_APPROVAL", reasons=[*reasons, "SIE guard: controversial, needs human review"],
                                 sie_model=s.sie_guard_model, sie_score=round(score, 3))
     except Exception as exc:
         logger.warning("guard failed: %s", type(exc).__name__)

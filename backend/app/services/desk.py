@@ -100,7 +100,7 @@ def process_inbound(channel: Literal["text", "voice", "webhook"], *, text: str |
         else:
             decision, key = "CONFIRM_ADDRESS", "confirm"
     reply = _REPLIES[key][lang].format(**ctx) if key != "ask" else _REPLIES["ask"][lang]
-    verdict = outbound_guard.check_outbound(reply, commits_money=commits_money)
+    verdict = outbound_guard.check_outbound(reply, commits_money=commits_money, context=text or None)
     return DeskResult(
         channel=channel, language=lang, input_text=text, transcript=transcript,
         locality_match=m.model_dump(), decision=decision, rule_fired=rule, reply=reply,

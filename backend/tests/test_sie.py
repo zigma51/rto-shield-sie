@@ -21,7 +21,8 @@ class FakeSIE:
 
     def chat_completions(self, model, messages, **kw):
         t = messages[-1]["content"].lower()
-        out = "Safety: Unsafe\nCategories: Insult" if "idiot" in t else "Safety: Safe"
+        out = ("Safety: Unsafe\nCategories: Insult" if "idiot" in t else
+               "Safety: Controversial\nCategories: Unethical" if "iffy" in t else "Safety: Safe")
         return {"choices": [{"message": {"role": "assistant", "content": out}}]}
 
     def encode(self, model, items):
@@ -85,3 +86,8 @@ def test_audio_format_detected_from_bytes_not_filename():
     from app.services import transcribe
     assert transcribe.detect_format(b"RIFF....WAVE", "note.ogg") == "wav"
     assert transcribe.detect_format(b"OggS....", "") == "ogg"
+
+
+def test_guard_holds_controversial_but_blocks_unsafe():
+    assert outbound_guard.check_outbound("this is iffy").decision == "HOLD_FOR_APPROVAL"
+    assert outbound_guard.check_outbound("you idiot").decision == "BLOCK"
