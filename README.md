@@ -55,7 +55,4 @@ Plus: a drafted message asking for an OTP is **blocked** before sending, and the
 ## What is simulated
 WhatsApp, courier, payment gateway and telephony are simulated (mock APIs, synthetic orders and a synthetic locality catalogue — `backend/app/data/localities.json`, not India Post data).
 
-## Origin
-Started from our earlier Google buildathon project (same core order pipeline); the SIE locality matching, outbound guard, voice-note path and this README are new for Infer-a-Thon.
-
 License: MIT
