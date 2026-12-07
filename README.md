@@ -19,12 +19,12 @@
 | guard (`chat_completions`) | `Qwen/Qwen3Guard-Gen-4B` | `services/outbound_guard.py` | Checks every agent message before sending (customer message as context); `Unsafe` blocks, fail-closed if the guard is down; money-committing messages `HOLD_FOR_APPROVAL` |
 | speech-to-text (`extract` audio) | `openai/whisper-large-v3-turbo` | `services/transcribe.py`, `POST /api/desk/process-voice` | Hindi voice notes → text → locality match |
 
-Gemini does the conversational planning; SIE does retrieval, matching, guarding and transcription.
+The desk agent's replies are templated per language (no LLM key needed); SIE does retrieval, matching, guarding and transcription.
 `GET /api/sie/status` reports whether SIE is configured; without a key the agent degrades to its deterministic rules and says so (`status: UNAVAILABLE`).
 
 ## Run it
 ```bash
-cp .env.example .env        # add SIE_API_KEY (console.superlinked.com) and GEMINI_API_KEY
+cp .env.example .env        # add SIE_API_KEY (console.superlinked.com); GEMINI_API_KEY is optional and not needed for the demo
 cd backend && python3.12 -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt -r ../requirements-dev.txt
 uvicorn app.main:app --reload     # memory mode, no cloud needed
 pytest                              # includes SIE tests with a fake client
