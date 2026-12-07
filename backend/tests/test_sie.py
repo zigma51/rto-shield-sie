@@ -88,6 +88,7 @@ def test_audio_format_detected_from_bytes_not_filename():
     assert transcribe.detect_format(b"OggS....", "") == "ogg"
 
 
-def test_guard_holds_controversial_but_blocks_unsafe():
-    assert outbound_guard.check_outbound("this is iffy").decision == "HOLD_FOR_APPROVAL"
+def test_guard_logs_controversial_but_blocks_unsafe():
+    v = outbound_guard.check_outbound("this is iffy")
+    assert v.decision == "ALLOW" and v.sie_score == 0.5 and v.reasons
     assert outbound_guard.check_outbound("you idiot").decision == "BLOCK"

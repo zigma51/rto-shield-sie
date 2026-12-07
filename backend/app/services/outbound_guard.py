@@ -29,6 +29,7 @@ class GuardVerdict(BaseModel):
 def check_outbound(text: str, *, commits_money: bool = False, approved: bool = False,
                    context: str | None = None) -> GuardVerdict:
     reasons: list[str] = []
+    notes: list[str] = []
     if _SECRET_ASK.search(text):
         return GuardVerdict(decision="BLOCK", reasons=["asks customer for a secret (OTP/PIN/CVV/card)"])
     if commits_money and not approved:
@@ -46,15 +47,15 @@ def check_outbound(text: str, *, commits_money: bool = False, approved: bool = F
             return GuardVerdict(decision="BLOCK", reasons=[*reasons, "SIE guard flagged message unsafe"],
                                 sie_model=s.sie_guard_model, sie_score=round(score, 3))
         if score is not None and score >= 0.5:
-            return GuardVerdict(decision="HOLD_FOR_APPROVAL", reasons=[*reasons, "SIE guard: controversial, needs human review"],
-                                sie_model=s.sie_guard_model, sie_score=round(score, 3))
+            # Qwen3Guard's "Controversial" tier fires on benign Hindi/Hinglish text, so it is logged, not enforced.
+            notes.append("SIE guard: controversial (logged, not blocked)")
     except Exception as exc:
         logger.warning("guard failed: %s", type(exc).__name__)
         return GuardVerdict(decision="HOLD_FOR_APPROVAL", reasons=[*reasons, "guard unavailable; fail closed"])
     if reasons:
         return GuardVerdict(decision="HOLD_FOR_APPROVAL", reasons=reasons, sie_model=s.sie_guard_model,
                             sie_score=None if score is None else round(score, 3))
-    return GuardVerdict(decision="ALLOW", sie_model=s.sie_guard_model,
+    return GuardVerdict(decision="ALLOW", reasons=notes, sie_model=s.sie_guard_model,
                         sie_score=None if score is None else round(score, 3))
 
 
