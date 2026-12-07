@@ -45,8 +45,23 @@ Run `python scripts/demo_cases.py` (live SIE; output saved to `runs/demo_output.
 
 Plus: a drafted message asking for an OTP is **blocked** before sending, and the SIE guard blocks abusive text.
 
+## Locality-matching eval (live SIE)
+`python scripts/eval_locality.py` runs 38 hand-labelled messy addresses (English, Hinglish, Devanagari) through the full SIE pipeline (extract → encode → rerank). 30 have a known correct pincode; 8 should *not* be confirmed (no usable locality, or outside the catalogue). Run on 7 Dec 2026; per-case output is in `docs/eval_locality_output.txt`.
+
+| | Result |
+|---|---|
+| Answerable cases confirmed with the correct pincode | **27 / 30 (90%)** |
+| Answerable cases confirmed with a *wrong* pincode | **0** |
+| Answerable cases where the agent asked instead of confirming | 3 |
+| Unanswerable cases correctly not confirmed | **8 / 8** |
+| Unanswerable cases falsely confirmed | 0 |
+
+By language (answerable correct / total): English 11/12, Hinglish 9/10, Hindi 7/8.
+
+The 3 misses all fell back to asking the customer rather than guessing: "near itpl main gate whitefield blr" (NO_MATCH), "lajpat nagar central market ke saamne, dilli" (NO_MATCH) and "अंधेरी वेस्ट, मुंबई" (AMBIGUOUS, rerank scores of the top candidates too close). We did not tune thresholds to these cases. Caveats: 38 cases is a small set, the catalogue is synthetic, and the cases were written by us.
+
 ## Honest limits
-- The locality catalogue is **synthetic (23 localities)**, not India Post data; confidence thresholds (0.60 / margin 0.25) were set from a handful of live examples, not a large eval.
+- The locality catalogue is **synthetic (23 localities)**, not India Post data; confidence thresholds (0.60 / margin 0.25) were set from a handful of live examples; the 38-case eval above was run afterwards and is small.
 - Qwen3Guard-Gen often rates benign Hindi/Hinglish as "Controversial"; we **log** that tier and only **block on Unsafe**. A multilingual guard eval is future work.
 - Voice quality depends on the recording; the demo's synthetic voice transcribed "बाणेर" as "बानेर" but still matched.
 - Replies are templated (no Gemini key was available), so the agent's wording is fixed per language.

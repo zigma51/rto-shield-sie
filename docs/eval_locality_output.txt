@@ -1,0 +1,9 @@
+python scripts/eval_locality.py  (live SIE, 7 Dec 2026)
+summary: answerable 30, correct 27 (90%), wrongly confirmed 0, asked-instead 3
+         unanswerable 8, correctly not confirmed 8, falsely confirmed 0
+         en {correct 11, abstained 1, correct_abstain 6}; hi {correct 7, abstained 1, correct_abstain 1}; hinglish {correct 9, abstained 1, correct_abstain 1}
+misses (all fell back to asking):
+  NO_MATCH   conf=0.003 exp=560066 | near itpl main gate whitefield blr
+  NO_MATCH   conf=0.007 exp=110024 | lajpat nagar central market ke saamne, dilli
+  AMBIGUOUS  conf=1.0   exp=400053 | अंधेरी वेस्ट, मुंबई
+Full per-case table: run the script; it writes runs/eval_results.json.
