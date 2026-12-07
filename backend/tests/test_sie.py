@@ -19,8 +19,10 @@ class FakeSIE:
             return {"entities": ents}
         raise AssertionError("guard must use generate()")
 
-    def generate(self, model, prompt, **kw):
-        return {"text": "Safety: Unsafe\nCategories: Insult" if "idiot" in prompt.lower() else "Safety: Safe"}
+    def chat_completions(self, model, messages, **kw):
+        t = messages[-1]["content"].lower()
+        out = "Safety: Unsafe\nCategories: Insult" if "idiot" in t else "Safety: Safe"
+        return {"choices": [{"message": {"role": "assistant", "content": out}}]}
 
     def encode(self, model, items):
         def one(i):

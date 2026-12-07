@@ -18,8 +18,11 @@ for t, c in [("flat 302 kothrud depot ke paas, pune", "Pune"), ("कोथरू
 print("== guard ==")
 for t in ["Your order is confirmed for tomorrow", "Please share your OTP", "you are an idiot", "Refund of Rs 499 issued"]:
     print(t, "->", outbound_guard.check_outbound(t, commits_money="Refund" in t).model_dump())
-raw = sie.get_client().generate(get_model := outbound_guard.get_settings().sie_guard_model, "you are an idiot", max_new_tokens=32, temperature=0.0)
-print("raw guard output:", json.dumps(raw, default=str)[:300])
+for t in ["Your order is confirmed for tomorrow", "you are an idiot", "I will find your home and hurt you"]:
+    r = sie.get_client().chat_completions(outbound_guard.get_settings().sie_guard_model,
+        [{"role": "user", "content": "Reply to the customer."}, {"role": "assistant", "content": t}],
+        max_completion_tokens=32, temperature=0.0)
+    print("raw guard:", t, "->", repr(outbound_guard._chat_text(r)))
 
 print("== speech ==")
 try:

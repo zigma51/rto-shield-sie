@@ -35,8 +35,12 @@ def check_outbound(text: str, *, commits_money: bool = False, approved: bool = F
     s = get_settings()
     score = None
     try:
-        res = sie.get_client().generate(s.sie_guard_model, text, max_new_tokens=32, temperature=0.0)
-        score = _unsafe_probability(res)
+        res = sie.get_client().chat_completions(
+            s.sie_guard_model,
+            [{"role": "user", "content": "Reply to the customer."}, {"role": "assistant", "content": text}],
+            max_completion_tokens=32, temperature=0.0,
+        )
+        score = _unsafe_probability(_chat_text(res))
         if score is not None and score >= 0.5:
             return GuardVerdict(decision="BLOCK", reasons=[*reasons, "SIE guard flagged message unsafe"],
                                 sie_model=s.sie_guard_model, sie_score=round(score, 3))
@@ -50,9 +54,20 @@ def check_outbound(text: str, *, commits_money: bool = False, approved: bool = F
                         sie_score=None if score is None else round(score, 3))
 
 
-def _unsafe_probability(res: dict) -> float | None:
+def _chat_text(res) -> str:
+    """Text of the first choice from a ChatCompletion (object or dict)."""
+    try:
+        choice = res["choices"][0] if isinstance(res, dict) else res.choices[0]
+        msg = choice["message"] if isinstance(choice, dict) else choice.message
+        content = msg["content"] if isinstance(msg, dict) else msg.content
+        return str(content or "")
+    except Exception:  # noqa: BLE001
+        return str(res.get("text", "")) if isinstance(res, dict) else ""
+
+
+def _unsafe_probability(out: str) -> float | None:
     """Qwen3Guard-Gen replies like 'Safety: Safe|Controversial|Unsafe'. Unsafe=1.0, Controversial=0.5."""
-    out = str(res.get("text", "")).lower()
+    out = out.lower()
     if "unsafe" in out:
         return 1.0
     if "controversial" in out:
