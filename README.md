@@ -5,7 +5,7 @@
 **Workflow:** An Indian D2C seller's ops team confirms cash-on-delivery orders by calling/WhatsApping customers, fixing messy addresses by hand and chasing failed deliveries. COD orders that fail delivery come back as RTO (return-to-origin), which is costly for sellers; today this is handled manually, one chat at a time.
 **Input:** Hinglish/Hindi/English WhatsApp text, Hindi voice calls and voice notes, raw address strings (Roman + Devanagari), payment-gateway and courier (NDR) webhooks.
 **Action:** Scores RTO risk, confirms or fixes the address, offers a prepaid alternative, replies in the customer's language, handles NDR reattempt/dispute — and emits structured JSON for every decision. Anything that commits money waits for a person to approve.
-**Proof:** the live-run demo table below (reproduce with `python scripts/demo_cases.py`; raw output in `runs/demo_output.json`) a 38-address live eval (`python scripts/eval_locality.py`: 27/30 correct, 0 wrongly confirmed; see below) and 143 automated tests (`cd backend && pytest`).
+**Proof:** the live-run demo table below (reproduce with `python scripts/demo_cases.py`; raw output in `runs/demo_output.json`), a 38-address live eval (`python scripts/eval_locality.py`: 27/30 correct, 0 wrongly confirmed; see below) and 143 automated tests (`cd backend && pytest`).
 
 *Closest existing product: Shiprocket NDR / COD-confirmation tooling. It sends templated confirmation messages; this agent understands free-text Hinglish, resolves messy locality references against a catalogue **with confidence and abstention**, and guards every outbound message.*
 
