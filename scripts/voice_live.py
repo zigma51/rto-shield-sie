@@ -4,12 +4,17 @@
     python scripts/voice_live.py                       # records 6 s, defaults: Pune, Rs 1200
     python scripts/voice_live.py --seconds 8 --city Mumbai --value 4800
     python scripts/voice_live.py --file my_note.wav    # skip the mic, use an existing WAV/OGG/MP3/M4A
+    python scripts/voice_live.py --no-speak            # do not read the reply aloud
+
+The agent's reply is spoken back with the macOS `say` command (Lekha for Hindi/Hinglish, Samantha for English).
 
 macOS asks once for microphone permission for your terminal / VS Code: allow it.
 Say something like: "Mera flat Baner mein hai, Pune" or in Hindi: "मेरा फ्लैट कोथरूड में है".
 """
 import argparse
 import os
+import shutil
+import subprocess
 import sys
 import time
 import wave
@@ -48,6 +53,7 @@ def main() -> None:
     ap.add_argument("--city", default="Pune")
     ap.add_argument("--value", type=int, default=1200, help="order value in INR")
     ap.add_argument("--file", help="use this audio file instead of the microphone")
+    ap.add_argument("--no-speak", action="store_true", help="do not read the reply aloud")
     a = ap.parse_args()
 
     if a.file:
@@ -64,6 +70,11 @@ def main() -> None:
     print(f"  decision: {r['decision']}  rule={r['rule_fired']}  needs_human={r['requires_human_approval']}")
     print(f"  reply   : {r['reply']}")
     print(f"  guard   : {r['guard']['decision']} {r['guard']['reasons']}")
+
+    if not a.no_speak and r["reply"] and shutil.which("say"):
+        voice = "Samantha" if r["language"] == "en" else "Lekha"
+        print(f"\n  speaking the reply ({voice})...")
+        subprocess.run(["say", "-v", voice, r["reply"]], check=False)
 
 
 if __name__ == "__main__":
